@@ -1,0 +1,27 @@
+{
+ "name": "SM_Prop_Binders",
+ "tris": 3101,
+ "verts": 2099,
+ "min": [
+  -0.22470000386238098,
+  -0.1379999965429306,
+  0.0
+ ],
+ "max": [
+  0.2387000024318695,
+  0.13819999992847443,
+  0.33709999918937683
+ ],
+ "slots": [
+  "PaintBlue",
+  "Paper",
+  "PlasticBlack",
+  "SteelRaw",
+  "PlasticGrey",
+  "PaintGreen",
+  "PaintAccent",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 1
+}

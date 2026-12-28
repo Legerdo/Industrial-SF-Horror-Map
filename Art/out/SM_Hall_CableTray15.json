@@ -1,0 +1,29 @@
+{
+ "name": "SM_Hall_CableTray15",
+ "tris": 98550,
+ "verts": 51198,
+ "min": [
+  -7.852499961853027,
+  -0.9710999727249146,
+  -2.819999933242798
+ ],
+ "max": [
+  7.802800178527832,
+  -0.04500000178813934,
+  0.34610000252723694
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelDark",
+  "PaintDark",
+  "Rubber",
+  "PlasticGrey",
+  "PaintBlue",
+  "PaintGrey",
+  "SteelRaw",
+  "PlasticBlack",
+  "Copper"
+ ],
+ "nanite": true,
+ "collision": 3
+}

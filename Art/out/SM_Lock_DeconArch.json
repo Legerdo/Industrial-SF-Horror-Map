@@ -1,0 +1,35 @@
+{
+ "name": "SM_Lock_DeconArch",
+ "tris": 85570,
+ "verts": 44064,
+ "min": [
+  -1.1100000143051147,
+  -0.3100000023841858,
+  -0.004999999888241291
+ ],
+ "max": [
+  1.2167999744415283,
+  0.3100000023841858,
+  3.200000047683716
+ ],
+ "slots": [
+  "PaintGrey",
+  "PaintAccent",
+  "PaintDark",
+  "SteelDark",
+  "Stainless",
+  "SteelRaw",
+  "Brass",
+  "EmisWhite",
+  "PlasticBlack",
+  "PaintGreen",
+  "EmisGreen",
+  "Lens",
+  "PaintBlue",
+  "Rubber",
+  "EmisAmber",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 5
+}

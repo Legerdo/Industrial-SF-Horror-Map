@@ -1,0 +1,24 @@
+{
+ "name": "SM_PG_CornerPost",
+ "tris": 6718,
+ "verts": 3670,
+ "min": [
+  -0.05000000074505806,
+  -0.20000000298023224,
+  0.19599999487400055
+ ],
+ "max": [
+  0.20000000298023224,
+  0.11800000071525574,
+  3.382999897003174
+ ],
+ "slots": [
+  "PaintDark",
+  "Concrete",
+  "SteelDark",
+  "Rubber",
+  "SteelRaw"
+ ],
+ "nanite": true,
+ "collision": 1
+}

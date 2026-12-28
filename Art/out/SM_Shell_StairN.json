@@ -1,0 +1,30 @@
+{
+ "name": "SM_Shell_StairN",
+ "tris": 73534,
+ "verts": 38607,
+ "min": [
+  -3.750499963760376,
+  -0.12600000202655792,
+  -0.0005000000237487257
+ ],
+ "max": [
+  3.750499963760376,
+  0.16300000250339508,
+  7.1504998207092285
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "Rubber",
+  "PaintGrey",
+  "PlasticBlack",
+  "PaintRed",
+  "Sign",
+  "SteelRaw",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 1
+}

@@ -1,0 +1,25 @@
+{
+ "name": "SM_Lab_Stool",
+ "tris": 21216,
+ "verts": 10942,
+ "min": [
+  -0.2897000014781952,
+  -0.25769999623298645,
+  0.0
+ ],
+ "max": [
+  0.27070000767707825,
+  0.2897999882698059,
+  0.6883999705314636
+ ],
+ "slots": [
+  "SteelRaw",
+  "PlasticBlack",
+  "PlasticGrey",
+  "Stainless",
+  "SteelDark",
+  "Rubber"
+ ],
+ "nanite": true,
+ "collision": 1
+}

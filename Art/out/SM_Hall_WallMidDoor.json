@@ -1,0 +1,32 @@
+{
+ "name": "SM_Hall_WallMidDoor",
+ "tris": 47400,
+ "verts": 24970,
+ "min": [
+  -2.5,
+  -0.3199999928474426,
+  -0.05999999865889549
+ ],
+ "max": [
+  2.5,
+  0.5,
+  4.5
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintAccent",
+  "SteelDark",
+  "FloorPlate",
+  "PaintGrey",
+  "SteelRaw",
+  "Rubber",
+  "SteelGalv",
+  "PlasticBlack",
+  "Screen",
+  "PaintGreen",
+  "PaintWhite",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 5
+}

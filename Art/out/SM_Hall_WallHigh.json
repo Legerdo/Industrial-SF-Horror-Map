@@ -1,0 +1,25 @@
+{
+ "name": "SM_Hall_WallHigh",
+ "tris": 55674,
+ "verts": 29142,
+ "min": [
+  -2.505000114440918,
+  -0.35199999809265137,
+  -0.004999999888241291
+ ],
+ "max": [
+  2.505000114440918,
+  0.5,
+  5.0
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "PaintGrey",
+  "SteelGalv",
+  "Rubber",
+  "SteelRaw"
+ ],
+ "nanite": true,
+ "collision": 1
+}

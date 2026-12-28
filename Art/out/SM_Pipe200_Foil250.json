@@ -1,0 +1,25 @@
+{
+ "name": "SM_Pipe200_Foil250",
+ "tris": 65326,
+ "verts": 33777,
+ "min": [
+  -0.0,
+  -0.2037999927997589,
+  -0.19429999589920044
+ ],
+ "max": [
+  2.5,
+  0.18479999899864197,
+  0.18639999628067017
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelDark",
+  "Foil",
+  "Stainless",
+  "SteelRaw",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 1
+}

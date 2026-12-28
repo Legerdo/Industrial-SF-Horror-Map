@@ -1,0 +1,32 @@
+{
+ "name": "SM_PG_Manifold",
+ "tris": 151592,
+ "verts": 82350,
+ "min": [
+  -1.1790000200271606,
+  -0.40149998664855957,
+  -0.8149999976158142
+ ],
+ "max": [
+  1.2039999961853027,
+  0.019999999552965164,
+  0.6952999830245972
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelDark",
+  "SteelRaw",
+  "Rubber",
+  "PaintGreen",
+  "PaintWhite",
+  "Brass",
+  "PaintDark",
+  "PlasticBlack",
+  "Copper",
+  "Stainless",
+  "PaintRed",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 2
+}

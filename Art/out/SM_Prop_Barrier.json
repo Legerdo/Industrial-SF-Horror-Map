@@ -1,0 +1,25 @@
+{
+ "name": "SM_Prop_Barrier",
+ "tris": 9904,
+ "verts": 5332,
+ "min": [
+  -0.8399999737739563,
+  -0.2199999988079071,
+  0.0
+ ],
+ "max": [
+  0.8399999737739563,
+  0.2199999988079071,
+  1.0049999952316284
+ ],
+ "slots": [
+  "PaintDark",
+  "PlasticBlack",
+  "Rubber",
+  "SteelRaw",
+  "PaintAccent",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 1
+}

@@ -1,0 +1,24 @@
+{
+ "name": "SM_Prop_PapersC",
+ "tris": 7434,
+ "verts": 4545,
+ "min": [
+  -0.3158000111579895,
+  -0.2370000034570694,
+  0.0
+ ],
+ "max": [
+  0.6762999892234802,
+  0.2919999957084656,
+  0.03539999946951866
+ ],
+ "slots": [
+  "PaintGreen",
+  "Paper",
+  "Sign",
+  "SteelDark",
+  "SteelRaw"
+ ],
+ "nanite": true,
+ "collision": 0
+}

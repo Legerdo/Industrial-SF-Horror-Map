@@ -1,0 +1,26 @@
+{
+ "name": "SM_Stair_450",
+ "tris": 114540,
+ "verts": 61266,
+ "min": [
+  -0.02199999988079071,
+  -0.675000011920929,
+  0.0
+ ],
+ "max": [
+  6.0894999504089355,
+  0.675000011920929,
+  5.607500076293945
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelRaw",
+  "PaintAccent",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 3,
+ "run": 5.985,
+ "ramp_run": 6.21
+}

@@ -1,0 +1,25 @@
+{
+ "name": "SM_Hall_BigNumber",
+ "tris": 21098,
+ "verts": 11624,
+ "min": [
+  -1.996000051498413,
+  -0.2800999879837036,
+  -0.9800000190734863
+ ],
+ "max": [
+  1.996000051498413,
+  0.0,
+  0.9800000190734863
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelRaw",
+  "SteelDark",
+  "PaintWhite",
+  "Sign",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 1
+}

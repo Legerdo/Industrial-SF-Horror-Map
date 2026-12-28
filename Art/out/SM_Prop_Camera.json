@@ -1,0 +1,26 @@
+{
+ "name": "SM_Prop_Camera",
+ "tris": 5994,
+ "verts": 3143,
+ "min": [
+  -0.09139999747276306,
+  -0.325300008058548,
+  -0.17520000040531158
+ ],
+ "max": [
+  0.11590000241994858,
+  0.0,
+  0.06499999761581421
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelRaw",
+  "PaintGrey",
+  "PlasticBlack",
+  "EmisRed",
+  "Rubber"
+ ],
+ "nanite": true,
+ "collision": 0
+}

@@ -1,0 +1,34 @@
+{
+ "name": "SM_Hatch_Frame",
+ "tris": 26484,
+ "verts": 13784,
+ "min": [
+  -0.6819999814033508,
+  -0.10000000149011612,
+  -0.05000000074505806
+ ],
+ "max": [
+  0.6819999814033508,
+  0.2619999945163727,
+  2.131999969482422
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelRaw",
+  "Rubber",
+  "SteelDark",
+  "PaintAccent",
+  "PlasticGrey",
+  "Stainless",
+  "EmisAmber",
+  "SteelGalv",
+  "Brass"
+ ],
+ "nanite": true,
+ "collision": 4,
+ "leaf_offset": [
+  -0.5,
+  0,
+  0
+ ]
+}

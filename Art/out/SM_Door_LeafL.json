@@ -1,0 +1,31 @@
+{
+ "name": "SM_Door_LeafL",
+ "tris": 26880,
+ "verts": 14295,
+ "min": [
+  -0.7450000047683716,
+  -0.06840000301599503,
+  0.007699999958276749
+ ],
+ "max": [
+  0.057500001043081284,
+  0.06840000301599503,
+  2.237299919128418
+ ],
+ "slots": [
+  "PaintGrey",
+  "PaintDark",
+  "SteelDark",
+  "SteelRaw",
+  "PaintAccent",
+  "Rubber",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 1,
+ "slide": [
+  -0.72,
+  0,
+  0
+ ]
+}

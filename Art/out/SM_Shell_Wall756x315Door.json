@@ -1,0 +1,25 @@
+{
+ "name": "SM_Shell_Wall756x315Door",
+ "tris": 30466,
+ "verts": 15666,
+ "min": [
+  -3.7804999351501465,
+  -0.08699999749660492,
+  -0.0024999999441206455
+ ],
+ "max": [
+  3.7804999351501465,
+  0.16300000250339508,
+  3.1505000591278076
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "Rubber",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 3
+}

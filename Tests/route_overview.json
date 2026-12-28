@@ -1,0 +1,117 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.BodyInRays 0"
+},
+{
+"op": "console",
+"name": "ShowFlag.Fog 0"
+},
+{
+"op": "console",
+"name": "ShowFlag.VolumetricFog 0"
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "console",
+"name": "ShowFlag.Vignette 0"
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "fire",
+"name": "GateOpen"
+},
+{
+"op": "lamp",
+"flag": false
+},
+{
+"op": "wait",
+"value": 14
+},
+{
+"op": "console",
+"name": "r.SetNearClipPlane 5802"
+},
+{
+"op": "cam",
+"name": "60",
+"p": [
+18.4,
+10.2,
+65.0237020535574
+],
+"value": -90,
+"pitch": -90,
+"flag": true
+},
+{
+"op": "shot",
+"name": "cut_upper",
+"value": 140
+},
+{
+"op": "console",
+"name": "r.SetNearClipPlane 5802"
+},
+{
+"op": "cam",
+"name": "60",
+"p": [
+18.4,
+10.2,
+60.373702053557395
+],
+"value": -90,
+"pitch": -90,
+"flag": true
+},
+{
+"op": "shot",
+"name": "cut_middle",
+"value": 140
+},
+{
+"op": "console",
+"name": "r.SetNearClipPlane 5802"
+},
+{
+"op": "cam",
+"name": "60",
+"p": [
+18.4,
+10.2,
+57.02370205355739
+],
+"value": -90,
+"pitch": -90,
+"flag": true
+},
+{
+"op": "shot",
+"name": "cut_lower",
+"value": 140
+}
+]

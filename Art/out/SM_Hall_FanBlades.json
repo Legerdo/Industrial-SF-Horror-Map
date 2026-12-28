@@ -1,0 +1,23 @@
+{
+ "name": "SM_Hall_FanBlades",
+ "tris": 31570,
+ "verts": 16808,
+ "min": [
+  -3.702500104904175,
+  -3.5478999614715576,
+  -0.46000000834465027
+ ],
+ "max": [
+  3.702500104904175,
+  3.5478999614715576,
+  0.5
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelRaw",
+  "SteelDark",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 0
+}

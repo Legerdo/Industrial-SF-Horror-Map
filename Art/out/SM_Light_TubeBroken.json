@@ -1,0 +1,30 @@
+{
+ "name": "SM_Light_TubeBroken",
+ "tris": 12386,
+ "verts": 6402,
+ "min": [
+  -0.6481999754905701,
+  -0.09749999642372131,
+  -0.6876000165939331
+ ],
+ "max": [
+  0.5436000227928162,
+  0.13940000534057617,
+  0.0
+ ],
+ "slots": [
+  "PaintGrey",
+  "PaintWhite",
+  "PaintDark",
+  "SteelRaw",
+  "SteelDark",
+  "PlasticBlack",
+  "Lens",
+  "SteelGalv",
+  "Rubber",
+  "PaintRed",
+  "Copper"
+ ],
+ "nanite": true,
+ "collision": 0
+}

@@ -1,0 +1,24 @@
+{
+ "name": "SM_Cat_Bracket",
+ "tris": 27336,
+ "verts": 13968,
+ "min": [
+  -0.20999999344348907,
+  -1.7900999784469604,
+  -1.3899999856948853
+ ],
+ "max": [
+  0.20999999344348907,
+  0.0020000000949949026,
+  -0.1770000010728836
+ ],
+ "slots": [
+  "PaintDark",
+  "Concrete",
+  "SteelDark",
+  "SteelRaw",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 3
+}

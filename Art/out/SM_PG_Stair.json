@@ -1,0 +1,23 @@
+{
+ "name": "SM_PG_Stair",
+ "tris": 117130,
+ "verts": 71272,
+ "min": [
+  -0.0215000007301569,
+  -0.6690000295639038,
+  0.0
+ ],
+ "max": [
+  5.46999979019165,
+  0.6690000295639038,
+  4.998700141906738
+ ],
+ "slots": [
+  "FloorPlate",
+  "PaintAccent",
+  "PaintDark",
+  "SteelDark"
+ ],
+ "nanite": true,
+ "collision": 3
+}

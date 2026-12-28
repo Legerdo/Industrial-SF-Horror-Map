@@ -1,0 +1,28 @@
+{
+ "name": "SM_Hall_Buttress",
+ "tris": 123060,
+ "verts": 65540,
+ "min": [
+  -0.4546000063419342,
+  -0.75,
+  -0.006200000178068876
+ ],
+ "max": [
+  0.45249998569488525,
+  0.004600000102072954,
+  18.002500534057617
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintGrey",
+  "SteelDark",
+  "SteelGalv",
+  "SteelRaw",
+  "PaintAccent",
+  "Rubber",
+  "PlasticGrey",
+  "EmisGreen"
+ ],
+ "nanite": true,
+ "collision": 8
+}

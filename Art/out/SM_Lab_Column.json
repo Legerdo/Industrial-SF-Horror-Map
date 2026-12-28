@@ -1,0 +1,36 @@
+{
+ "name": "SM_Lab_Column",
+ "tris": 49549,
+ "verts": 25574,
+ "min": [
+  -0.3799999952316284,
+  -0.3799999952316284,
+  0.0
+ ],
+ "max": [
+  0.3982999920845032,
+  0.3799999952316284,
+  3.7100000381469727
+ ],
+ "slots": [
+  "Epoxy",
+  "Stainless",
+  "PaintDark",
+  "PaintWhite",
+  "PlasticGrey",
+  "SteelRaw",
+  "PaintAccent",
+  "PaintGrey",
+  "SteelDark",
+  "PlasticBlack",
+  "PaintRed",
+  "Brass",
+  "Paper",
+  "SteelGalv",
+  "Copper",
+  "PaintBlue",
+  "Rubber"
+ ],
+ "nanite": true,
+ "collision": 2
+}

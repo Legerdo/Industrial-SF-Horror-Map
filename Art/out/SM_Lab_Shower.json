@@ -1,0 +1,27 @@
+{
+ "name": "SM_Lab_Shower",
+ "tris": 20804,
+ "verts": 10532,
+ "min": [
+  -0.1720000058412552,
+  -0.7297999858856201,
+  0.0
+ ],
+ "max": [
+  0.1720000058412552,
+  0.2150000035762787,
+  2.5199999809265137
+ ],
+ "slots": [
+  "PaintGreen",
+  "SteelDark",
+  "Stainless",
+  "SteelRaw",
+  "PaintAccent",
+  "Brass",
+  "PlasticGrey",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 2
+}

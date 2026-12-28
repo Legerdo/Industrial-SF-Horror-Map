@@ -1,0 +1,26 @@
+{
+ "name": "SM_Cat_Landing",
+ "tris": 47889,
+ "verts": 26298,
+ "min": [
+  -1.252500057220459,
+  -1.25,
+  -0.18000000715255737
+ ],
+ "max": [
+  1.252500057220459,
+  1.25,
+  0.00839999970048666
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "Rubber",
+  "Sign",
+  "SteelRaw",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 1
+}

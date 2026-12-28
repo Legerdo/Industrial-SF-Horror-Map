@@ -1,0 +1,35 @@
+{
+ "name": "SM_Lock_Panel",
+ "tris": 13436,
+ "verts": 7008,
+ "min": [
+  -0.2709999978542328,
+  -0.2930999994277954,
+  -0.3100000023841858
+ ],
+ "max": [
+  0.23499999940395355,
+  0.008200000040233135,
+  0.4090999960899353
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintGreen",
+  "PaintGrey",
+  "SteelDark",
+  "SteelRaw",
+  "PlasticBlack",
+  "Screen",
+  "Stainless",
+  "EmisRed",
+  "EmisAmber",
+  "Lens",
+  "PaintRed",
+  "PaintAccent",
+  "Brass",
+  "Sign",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 1
+}

@@ -1,0 +1,32 @@
+{
+ "name": "SM_Lab_LampArm",
+ "tris": 29934,
+ "verts": 15642,
+ "min": [
+  -0.15000000596046448,
+  -0.1940000057220459,
+  -1.5575000047683716
+ ],
+ "max": [
+  0.5906000137329102,
+  0.34380000829696655,
+  0.0
+ ],
+ "slots": [
+  "PaintWhite",
+  "SteelDark",
+  "PlasticGrey",
+  "Stainless",
+  "PlasticBlack",
+  "Rubber",
+  "SteelRaw",
+  "EmisWhite"
+ ],
+ "nanite": true,
+ "collision": 0,
+ "lamp": [
+  0.123,
+  0.024,
+  -1.455
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "name": "SM_Hall_FanHousing",
+ "tris": 69244,
+ "verts": 35698,
+ "min": [
+  -4.190499782562256,
+  -4.190499782562256,
+  -0.6600000262260437
+ ],
+ "max": [
+  4.190499782562256,
+  4.190700054168701,
+  1.899999976158142
+ ],
+ "slots": [
+  "PaintGrey",
+  "PaintAccent",
+  "PaintDark",
+  "SteelDark",
+  "PaintGreen",
+  "PaintBlue",
+  "Brass",
+  "Copper",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 5
+}

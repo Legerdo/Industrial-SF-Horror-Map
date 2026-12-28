@@ -1,0 +1,26 @@
+{
+ "name": "SM_Prop_PalletJack",
+ "tris": 19822,
+ "verts": 10064,
+ "min": [
+  -0.27140000462532043,
+  -0.7724000215530396,
+  0.0
+ ],
+ "max": [
+  0.27140000462532043,
+  0.8514999747276306,
+  1.405500054359436
+ ],
+ "slots": [
+  "PaintAccent",
+  "PlasticGrey",
+  "SteelRaw",
+  "PaintDark",
+  "Brass",
+  "Rubber",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 3
+}

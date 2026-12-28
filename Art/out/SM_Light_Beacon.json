@@ -1,0 +1,26 @@
+{
+ "name": "SM_Light_Beacon",
+ "tris": 12988,
+ "verts": 6658,
+ "min": [
+  -0.11959999799728394,
+  -0.09600000083446503,
+  -0.0024999999441206455
+ ],
+ "max": [
+  0.09600000083446503,
+  0.1193000003695488,
+  0.20569999516010284
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "EmisRed",
+  "Rubber",
+  "SteelRaw",
+  "PaintGrey",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 0
+}

@@ -1,0 +1,40 @@
+{
+ "name": "SM_Lock_WallLocker",
+ "tris": 279671,
+ "verts": 143237,
+ "min": [
+  -1.252500057220459,
+  -0.21559999883174896,
+  0.0
+ ],
+ "max": [
+  1.252500057220459,
+  0.5,
+  3.200000047683716
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "SteelRaw",
+  "PaintGrey",
+  "Rubber",
+  "PlasticBlack",
+  "Stainless",
+  "EmisGreen",
+  "Lens",
+  "EmisWhite",
+  "PaintGreen",
+  "PaintAccent",
+  "EmisAmber",
+  "PaintWhite",
+  "Brass",
+  "PaintBlue",
+  "Fabric",
+  "PaintRed",
+  "Screen",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 9
+}

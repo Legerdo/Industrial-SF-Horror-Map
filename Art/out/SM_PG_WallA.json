@@ -1,0 +1,28 @@
+{
+ "name": "SM_PG_WallA",
+ "tris": 57333,
+ "verts": 29835,
+ "min": [
+  -1.2549999952316284,
+  -0.10999999940395355,
+  -0.0024999999441206455
+ ],
+ "max": [
+  1.2549999952316284,
+  0.46000000834465027,
+  3.4024999141693115
+ ],
+ "slots": [
+  "Concrete",
+  "PaintAccent",
+  "SteelDark",
+  "SteelGalv",
+  "PaintDark",
+  "PaintGrey",
+  "Brass",
+  "Rubber",
+  "SteelRaw"
+ ],
+ "nanite": true,
+ "collision": 2
+}

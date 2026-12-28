@@ -1,0 +1,24 @@
+{
+ "name": "SM_Shell_Passage",
+ "tris": 13864,
+ "verts": 7076,
+ "min": [
+  -1.25,
+  -0.023900000378489494,
+  -0.20000000298023224
+ ],
+ "max": [
+  1.25,
+  1.208899974822998,
+  3.4000000953674316
+ ],
+ "slots": [
+  "Concrete",
+  "PaintAccent",
+  "SteelDark",
+  "PaintDark",
+  "FloorPlate"
+ ],
+ "nanite": true,
+ "collision": 4
+}

@@ -1,0 +1,26 @@
+{
+ "name": "SM_Prop_Bucket",
+ "tris": 14500,
+ "verts": 7332,
+ "min": [
+  -0.15919999778270721,
+  -0.18060000240802765,
+  0.0
+ ],
+ "max": [
+  0.18029999732971191,
+  0.17820000648498535,
+  0.4406000077724457
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelDark",
+  "SteelRaw",
+  "PlasticBlack",
+  "Fabric",
+  "PaintAccent",
+  "PlasticGrey"
+ ],
+ "nanite": true,
+ "collision": 0
+}

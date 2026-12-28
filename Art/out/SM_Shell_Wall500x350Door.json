@@ -1,0 +1,25 @@
+{
+ "name": "SM_Shell_Wall500x350Door",
+ "tris": 19308,
+ "verts": 9936,
+ "min": [
+  -2.500499963760376,
+  -0.08699999749660492,
+  -0.0024999999441206455
+ ],
+ "max": [
+  2.500499963760376,
+  0.16300000250339508,
+  3.500499963760376
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "Rubber",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 3
+}

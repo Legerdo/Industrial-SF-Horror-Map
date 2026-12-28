@@ -1,0 +1,30 @@
+{
+ "name": "SM_Spine_WallA",
+ "tris": 45876,
+ "verts": 24072,
+ "min": [
+  -1.25,
+  1.292099952697754,
+  -0.05000000074505806
+ ],
+ "max": [
+  1.25,
+  1.975000023841858,
+  3.1700000762939453
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "Stainless",
+  "PlasticBlack",
+  "SteelRaw",
+  "EmisAmber",
+  "EmisWarm",
+  "Rubber",
+  "SteelGalv",
+  "PaintRed",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 3
+}

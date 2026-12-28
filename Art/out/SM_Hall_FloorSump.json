@@ -1,0 +1,23 @@
+{
+ "name": "SM_Hall_FloorSump",
+ "tris": 27788,
+ "verts": 14326,
+ "min": [
+  -7.49399995803833,
+  -7.49399995803833,
+  -0.4000000059604645
+ ],
+ "max": [
+  7.49399995803833,
+  7.49399995803833,
+  0.006200000178068876
+ ],
+ "slots": [
+  "Concrete",
+  "SteelDark",
+  "SteelRaw",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 8
+}

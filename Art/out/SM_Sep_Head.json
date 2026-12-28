@@ -1,0 +1,37 @@
+{
+ "name": "SM_Sep_Head",
+ "tris": 150404,
+ "verts": 83252,
+ "min": [
+  -2.6837000846862793,
+  -2.6837000846862793,
+  8.706000328063965
+ ],
+ "max": [
+  2.6837000846862793,
+  2.6837000846862793,
+  13.998499870300293
+ ],
+ "slots": [
+  "PaintGrey",
+  "SteelDark",
+  "PaintDark",
+  "Rubber",
+  "SteelRaw",
+  "Rust",
+  "PlasticBlack",
+  "Growth",
+  "Sign",
+  "PaintGreen",
+  "Brass",
+  "PaintAccent",
+  "PaintRed",
+  "FloorPlate",
+  "PaintBlue",
+  "Stainless",
+  "PaintWhite",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 19
+}

@@ -1,0 +1,38 @@
+{
+ "name": "SM_Lab_Tank",
+ "tris": 201255,
+ "verts": 103640,
+ "min": [
+  -0.6499999761581421,
+  -0.7663000226020813,
+  0.0
+ ],
+ "max": [
+  0.6499999761581421,
+  0.6499999761581421,
+  2.671799898147583
+ ],
+ "slots": [
+  "Epoxy",
+  "Stainless",
+  "SteelDark",
+  "Rubber",
+  "SteelRaw",
+  "PaintBlue",
+  "PlasticBlack",
+  "PaintAccent",
+  "PaintWhite",
+  "PaintRed",
+  "Brass",
+  "Screen",
+  "EmisGreen",
+  "EmisAmber",
+  "Lens",
+  "Sign",
+  "EmisWhite",
+  "PaintDark",
+  "Growth"
+ ],
+ "nanite": true,
+ "collision": 4
+}

@@ -1,0 +1,26 @@
+{
+ "name": "SM_Cat_Deck250Solid",
+ "tris": 124244,
+ "verts": 78152,
+ "min": [
+  -1.252500057220459,
+  -0.9024999737739563,
+  -0.18000000715255737
+ ],
+ "max": [
+  1.252500057220459,
+  0.9024999737739563,
+  0.1370999962091446
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "Rubber",
+  "PaintGrey",
+  "SteelRaw",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 1
+}

@@ -1,0 +1,1122 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "wait",
+"value": 12
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 0"
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "place",
+"p": [
+10.6,
+-0.4,
+0
+],
+"value": 28,
+"pitch": -2
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "03_spine_window_epic",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "07_pumps_epic",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "11_hall_low_epic",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+28.0,
+19.9,
+4.5
+],
+"value": 208,
+"pitch": -10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "14_hall_overlook_epic",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "18_lab_epic",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "19_quarantine_epic",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "place",
+"p": [
+10.6,
+-0.4,
+0
+],
+"value": 28,
+"pitch": -2
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "03_spine_window_native",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "07_pumps_native",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "11_hall_low_native",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+28.0,
+19.9,
+4.5
+],
+"value": 208,
+"pitch": -10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "14_hall_overlook_native",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "18_lab_native",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "19_quarantine_native",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "place",
+"p": [
+10.6,
+-0.4,
+0
+],
+"value": 28,
+"pitch": -2
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "03_spine_window_clas",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "07_pumps_clas",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "11_hall_low_clas",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+28.0,
+19.9,
+4.5
+],
+"value": 208,
+"pitch": -10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "14_hall_overlook_clas",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "18_lab_clas",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "19_quarantine_clas",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "place",
+"p": [
+10.6,
+-0.4,
+0
+],
+"value": 28,
+"pitch": -2
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clashit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "03_spine_window_clashit",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clashit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "07_pumps_clashit",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clashit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "11_hall_low_clashit",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+28.0,
+19.9,
+4.5
+],
+"value": 208,
+"pitch": -10
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clashit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "14_hall_overlook_clashit",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clashit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "18_lab_clashit",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clashit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 1.5
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "shot",
+"name": "19_quarantine_clashit",
+"value": 30
+}
+]

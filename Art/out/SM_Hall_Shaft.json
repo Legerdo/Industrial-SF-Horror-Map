@@ -1,0 +1,27 @@
+{
+ "name": "SM_Hall_Shaft",
+ "tris": 135918,
+ "verts": 69233,
+ "min": [
+  -4.420000076293945,
+  -4.420000076293945,
+  -0.0024999999441206455
+ ],
+ "max": [
+  4.420000076293945,
+  4.420000076293945,
+  5.005000114440918
+ ],
+ "slots": [
+  "PaintGrey",
+  "PaintDark",
+  "SteelDark",
+  "PlasticBlack",
+  "SteelGalv",
+  "PaintAccent",
+  "EmisWhite",
+  "Rubber"
+ ],
+ "nanite": true,
+ "collision": 5
+}

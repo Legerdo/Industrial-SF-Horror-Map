@@ -1,0 +1,28 @@
+{
+ "name": "SM_PG_Floor",
+ "tris": 32158,
+ "verts": 17289,
+ "min": [
+  -1.252500057220459,
+  -1.2999999523162842,
+  -0.550000011920929
+ ],
+ "max": [
+  1.252500057220459,
+  1.2999999523162842,
+  0.0885000005364418
+ ],
+ "slots": [
+  "Concrete",
+  "SteelGalv",
+  "SteelDark",
+  "Brine",
+  "Rubber",
+  "PaintAccent",
+  "FloorPlate",
+  "PlasticBlack",
+  "SteelRaw"
+ ],
+ "nanite": true,
+ "collision": 3
+}

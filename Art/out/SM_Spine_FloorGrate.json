@@ -1,0 +1,28 @@
+{
+ "name": "SM_Spine_FloorGrate",
+ "tris": 32470,
+ "verts": 16962,
+ "min": [
+  -1.2506999969482422,
+  -1.600000023841858,
+  -0.2685000002384186
+ ],
+ "max": [
+  1.2506999969482422,
+  1.600000023841858,
+  0.005200000014156103
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "FloorPlate",
+  "PlasticBlack",
+  "Rubber",
+  "PaintAccent",
+  "SteelGalv",
+  "SteelRaw",
+  "PaintGreen"
+ ],
+ "nanite": true,
+ "collision": 1
+}

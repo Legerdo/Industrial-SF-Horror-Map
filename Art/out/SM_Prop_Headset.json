@@ -1,0 +1,25 @@
+{
+ "name": "SM_Prop_Headset",
+ "tris": 14608,
+ "verts": 7353,
+ "min": [
+  -0.09040000289678574,
+  -0.08649999648332596,
+  0.0
+ ],
+ "max": [
+  0.13279999792575836,
+  0.11659999936819077,
+  0.15299999713897705
+ ],
+ "slots": [
+  "SteelRaw",
+  "Rubber",
+  "PlasticBlack",
+  "Fabric",
+  "PaintAccent",
+  "Brass"
+ ],
+ "nanite": true,
+ "collision": 0
+}

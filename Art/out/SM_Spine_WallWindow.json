@@ -1,0 +1,33 @@
+{
+ "name": "SM_Spine_WallWindow",
+ "tris": 50992,
+ "verts": 26914,
+ "min": [
+  -1.25,
+  1.2934999465942383,
+  -0.05000000074505806
+ ],
+ "max": [
+  1.25,
+  2.450000047683716,
+  3.1700000762939453
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "Stainless",
+  "PlasticBlack",
+  "SteelRaw",
+  "EmisAmber",
+  "EmisWarm",
+  "Rubber",
+  "SteelGalv",
+  "PaintRed",
+  "PaintGrey",
+  "Brass",
+  "Copper",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 5
+}

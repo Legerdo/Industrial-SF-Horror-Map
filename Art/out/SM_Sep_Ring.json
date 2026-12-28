@@ -1,0 +1,31 @@
+{
+ "name": "SM_Sep_Ring",
+ "tris": 241435,
+ "verts": 148151,
+ "min": [
+  -4.617599964141846,
+  -4.575200080871582,
+  2.244999885559082
+ ],
+ "max": [
+  4.617599964141846,
+  4.575200080871582,
+  5.135000228881836
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintAccent",
+  "FloorPlate",
+  "SteelDark",
+  "SteelGalv",
+  "SteelRaw",
+  "PaintRed",
+  "Brass",
+  "Rubber",
+  "Sign",
+  "FloorRubber",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 46
+}

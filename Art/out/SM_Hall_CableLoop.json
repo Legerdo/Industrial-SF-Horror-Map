@@ -1,0 +1,27 @@
+{
+ "name": "SM_Hall_CableLoop",
+ "tris": 97330,
+ "verts": 49096,
+ "min": [
+  -2.7850000858306885,
+  -0.48500001430511475,
+  -1.3626999855041504
+ ],
+ "max": [
+  2.7850000858306885,
+  0.0,
+  0.8600000143051147
+ ],
+ "slots": [
+  "SteelDark",
+  "Rubber",
+  "PlasticGrey",
+  "PaintAccent",
+  "SteelRaw",
+  "PaintDark",
+  "SteelGalv",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 0
+}

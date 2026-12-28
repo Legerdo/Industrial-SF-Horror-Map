@@ -1,0 +1,31 @@
+{
+ "name": "SM_Spine_GateLeaf",
+ "tris": 39546,
+ "verts": 20548,
+ "min": [
+  -0.028999999165534973,
+  -0.7919999957084656,
+  -0.008999999612569809
+ ],
+ "max": [
+  0.164000004529953,
+  0.7519999742507935,
+  2.378999948501587
+ ],
+ "slots": [
+  "PaintAccent",
+  "SteelRaw",
+  "SteelDark",
+  "PaintGrey",
+  "PlasticBlack",
+  "PaintDark",
+  "EmisRed",
+  "PlasticGrey",
+  "Rubber",
+  "Brass",
+  "Sign",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 1
+}

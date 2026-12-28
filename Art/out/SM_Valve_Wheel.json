@@ -1,0 +1,24 @@
+{
+ "name": "SM_Valve_Wheel",
+ "tris": 12514,
+ "verts": 6323,
+ "min": [
+  -0.19979999959468842,
+  -0.05249999836087227,
+  -0.19900000095367432
+ ],
+ "max": [
+  0.19979999959468842,
+  0.017999999225139618,
+  0.19900000095367432
+ ],
+ "slots": [
+  "PaintRed",
+  "SteelRaw",
+  "Stainless",
+  "SteelDark",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 0
+}

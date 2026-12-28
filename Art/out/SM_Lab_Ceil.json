@@ -1,0 +1,31 @@
+{
+ "name": "SM_Lab_Ceil",
+ "tris": 21984,
+ "verts": 11202,
+ "min": [
+  -1.252500057220459,
+  -1.252500057220459,
+  -0.06549999862909317
+ ],
+ "max": [
+  1.252500057220459,
+  1.252500057220459,
+  0.4699999988079071
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelGalv",
+  "PlasticGrey",
+  "PaintWhite",
+  "Stainless",
+  "EmisWhite",
+  "SteelDark",
+  "PlasticBlack",
+  "SteelRaw",
+  "Brass",
+  "PaintRed",
+  "EmisRed"
+ ],
+ "nanite": true,
+ "collision": 1
+}

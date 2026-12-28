@@ -1,0 +1,33 @@
+{
+ "name": "SM_Lock_WallA",
+ "tris": 65023,
+ "verts": 33743,
+ "min": [
+  -1.252500057220459,
+  -0.1274999976158142,
+  0.0
+ ],
+ "max": [
+  1.252500057220459,
+  0.23000000417232513,
+  3.200000047683716
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "PaintGrey",
+  "PlasticBlack",
+  "PaintAccent",
+  "SteelRaw",
+  "Sign",
+  "PaintBlue",
+  "Stainless",
+  "PaintWhite",
+  "PaintRed",
+  "Brass",
+  "Rubber",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 2
+}

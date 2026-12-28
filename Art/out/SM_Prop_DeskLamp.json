@@ -1,0 +1,31 @@
+{
+ "name": "SM_Prop_DeskLamp",
+ "tris": 15966,
+ "verts": 8066,
+ "min": [
+  -0.08500000089406967,
+  -0.2280000001192093,
+  -0.0024999999441206455
+ ],
+ "max": [
+  0.1664000004529953,
+  0.17159999907016754,
+  0.49459999799728394
+ ],
+ "slots": [
+  "PaintGreen",
+  "Rubber",
+  "SteelRaw",
+  "EmisWarm",
+  "PlasticBlack",
+  "Brass"
+ ],
+ "nanite": true,
+ "collision": 1,
+ "bulb": [
+  0,
+  -0.142,
+  0.375
+ ],
+ "aim": "down and slightly towards -Y"
+}

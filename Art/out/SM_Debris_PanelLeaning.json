@@ -1,0 +1,27 @@
+{
+ "name": "SM_Debris_PanelLeaning",
+ "tris": 17042,
+ "verts": 9016,
+ "min": [
+  -0.5199999809265137,
+  -0.4756999909877777,
+  0.0012000000569969416
+ ],
+ "max": [
+  0.5199999809265137,
+  -0.0010000000474974513,
+  0.9509999752044678
+ ],
+ "slots": [
+  "PaintGrey",
+  "SteelRaw",
+  "PlasticBlack",
+  "SteelDark",
+  "PaintDark",
+  "Paper",
+  "Foil",
+  "Rubber"
+ ],
+ "nanite": true,
+ "collision": 1
+}

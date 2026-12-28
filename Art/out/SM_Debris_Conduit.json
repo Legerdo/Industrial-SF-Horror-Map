@@ -1,0 +1,27 @@
+{
+ "name": "SM_Debris_Conduit",
+ "tris": 17252,
+ "verts": 8890,
+ "min": [
+  -0.7161999940872192,
+  -0.49639999866485596,
+  -0.003000000026077032
+ ],
+ "max": [
+  0.6420999765396118,
+  0.492900013923645,
+  0.08709999918937683
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelDark",
+  "PlasticBlack",
+  "SteelRaw",
+  "PaintRed",
+  "Rubber",
+  "PaintBlue",
+  "Copper"
+ ],
+ "nanite": true,
+ "collision": 0
+}

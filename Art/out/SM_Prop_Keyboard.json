@@ -1,0 +1,22 @@
+{
+ "name": "SM_Prop_Keyboard",
+ "tris": 9764,
+ "verts": 5219,
+ "min": [
+  -0.22499999403953552,
+  -0.07750000059604645,
+  0.0
+ ],
+ "max": [
+  0.22499999403953552,
+  0.15549999475479126,
+  0.04470000043511391
+ ],
+ "slots": [
+  "PlasticGrey",
+  "PlasticBlack",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 0
+}

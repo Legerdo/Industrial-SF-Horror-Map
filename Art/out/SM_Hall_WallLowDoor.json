@@ -1,0 +1,32 @@
+{
+ "name": "SM_Hall_WallLowDoor",
+ "tris": 47397,
+ "verts": 24430,
+ "min": [
+  -2.505000114440918,
+  -0.21199999749660492,
+  -0.05999999865889549
+ ],
+ "max": [
+  2.505000114440918,
+  0.5,
+  4.0
+ ],
+ "slots": [
+  "PaintDark",
+  "Concrete",
+  "Rust",
+  "PlasticGrey",
+  "SteelGalv",
+  "SteelDark",
+  "PaintAccent",
+  "FloorPlate",
+  "Rubber",
+  "PaintGrey",
+  "SteelRaw",
+  "EmisAmber",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 5
+}

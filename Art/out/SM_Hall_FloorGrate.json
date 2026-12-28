@@ -1,0 +1,27 @@
+{
+ "name": "SM_Hall_FloorGrate",
+ "tris": 40304,
+ "verts": 22074,
+ "min": [
+  -2.502500057220459,
+  -2.496000051498413,
+  -0.8199999928474426
+ ],
+ "max": [
+  2.502500057220459,
+  2.496000051498413,
+  0.004999999888241291
+ ],
+ "slots": [
+  "Concrete",
+  "Rubber",
+  "SteelDark",
+  "SteelGalv",
+  "SteelRaw",
+  "PaintDark",
+  "PaintGrey",
+  "PaintBlue"
+ ],
+ "nanite": true,
+ "collision": 3
+}

@@ -1,0 +1,21 @@
+{
+ "name": "SM_Prop_FireCabinet_Glazing",
+ "tris": 108,
+ "verts": 56,
+ "min": [
+  -0.26499998569488525,
+  -0.24199999868869781,
+  -0.18000000715255737
+ ],
+ "max": [
+  0.26499998569488525,
+  -0.23800000548362732,
+  0.3499999940395355
+ ],
+ "slots": [
+  "Glass"
+ ],
+ "nanite": false,
+ "collision": 0,
+ "glazing_of": "SM_Prop_FireCabinet"
+}

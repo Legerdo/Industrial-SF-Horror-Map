@@ -1,0 +1,23 @@
+{
+ "name": "SM_Prop_Thermos",
+ "tris": 11084,
+ "verts": 5570,
+ "min": [
+  -0.04500000178813934,
+  -0.04749999940395355,
+  0.0
+ ],
+ "max": [
+  0.08219999819993973,
+  0.04500000178813934,
+  0.2879999876022339
+ ],
+ "slots": [
+  "SteelRaw",
+  "PaintGreen",
+  "PlasticBlack",
+  "Paper"
+ ],
+ "nanite": true,
+ "collision": 0
+}

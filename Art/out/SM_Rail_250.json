@@ -1,0 +1,22 @@
+{
+ "name": "SM_Rail_250",
+ "tris": 16068,
+ "verts": 8140,
+ "min": [
+  -1.25,
+  -0.04800000041723251,
+  0.0
+ ],
+ "max": [
+  1.25,
+  0.05400000140070915,
+  1.1139999628067017
+ ],
+ "slots": [
+  "PaintAccent",
+  "PaintDark",
+  "SteelDark"
+ ],
+ "nanite": true,
+ "collision": 1
+}

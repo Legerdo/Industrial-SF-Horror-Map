@@ -1,0 +1,29 @@
+{
+ "name": "SM_Flood_Head",
+ "tris": 33872,
+ "verts": 17196,
+ "min": [
+  -0.36390000581741333,
+  -0.25679999589920044,
+  0.0
+ ],
+ "max": [
+  0.36390000581741333,
+  0.2282000035047531,
+  0.5159000158309937
+ ],
+ "slots": [
+  "PaintDark",
+  "Rubber",
+  "SteelDark",
+  "PlasticBlack",
+  "Stainless",
+  "EmisWhite",
+  "SteelGalv",
+  "Brass",
+  "SteelRaw",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 1
+}

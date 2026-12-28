@@ -1,0 +1,28 @@
+{
+ "name": "SM_Cable_Torn",
+ "tris": 19200,
+ "verts": 10066,
+ "min": [
+  -0.17180000245571136,
+  -0.0949999988079071,
+  -1.215000033378601
+ ],
+ "max": [
+  0.155799999833107,
+  0.11959999799728394,
+  0.0012000000569969416
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelDark",
+  "Rubber",
+  "PaintBlue",
+  "Copper",
+  "PaintAccent",
+  "PlasticBlack",
+  "PlasticGrey",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 0
+}

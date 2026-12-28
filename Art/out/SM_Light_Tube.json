@@ -1,0 +1,27 @@
+{
+ "name": "SM_Light_Tube",
+ "tris": 10216,
+ "verts": 5336,
+ "min": [
+  -0.6309999823570251,
+  -0.09950000047683716,
+  -0.1421000063419342
+ ],
+ "max": [
+  0.6309999823570251,
+  0.09950000047683716,
+  0.0
+ ],
+ "slots": [
+  "PaintGrey",
+  "PaintWhite",
+  "PaintDark",
+  "SteelRaw",
+  "SteelDark",
+  "PlasticBlack",
+  "EmisWhite",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 0
+}

@@ -1,0 +1,29 @@
+{
+ "name": "SM_Ctrl_BreakerLever",
+ "tris": 10640,
+ "verts": 5438,
+ "min": [
+  -0.1379999965429306,
+  -0.03999999910593033,
+  -0.035999998450279236
+ ],
+ "max": [
+  0.1379999965429306,
+  0.03999999910593033,
+  0.5350000262260437
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelRaw",
+  "SteelDark",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 0,
+ "pivot": "lever pivot axis (X)",
+ "attach": [
+  0,
+  -0.375,
+  1.16
+ ]
+}

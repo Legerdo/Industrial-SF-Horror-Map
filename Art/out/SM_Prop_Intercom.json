@@ -1,0 +1,29 @@
+{
+ "name": "SM_Prop_Intercom",
+ "tris": 14628,
+ "verts": 7622,
+ "min": [
+  -0.10000000149011612,
+  -0.13199999928474426,
+  -0.23770000040531158
+ ],
+ "max": [
+  0.10000000149011612,
+  0.0,
+  0.27639999985694885
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintGrey",
+  "SteelDark",
+  "PlasticBlack",
+  "SteelRaw",
+  "PaintAccent",
+  "EmisGreen",
+  "Lens",
+  "Rubber",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 0
+}

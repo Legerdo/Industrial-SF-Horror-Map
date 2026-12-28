@@ -1,0 +1,511 @@
+[
+{
+"op": "hud",
+"flag": true
+},
+{
+"op": "menu",
+"name": "None",
+"pitch": 0,
+"flag": false,
+"value": 3
+},
+{
+"op": "title"
+},
+{
+"op": "wait",
+"value": 4.0
+},
+{
+"op": "menu",
+"name": "Title",
+"pitch": 0,
+"flag": false,
+"value": 3
+},
+{
+"op": "uishot",
+"name": "01_title",
+"value": 45
+},
+{
+"op": "key",
+"name": "SpaceBar",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Main",
+"pitch": 0,
+"flag": false,
+"value": 3
+},
+{
+"op": "wait",
+"value": 1
+},
+{
+"op": "uishot",
+"name": "02_main",
+"value": 45
+},
+{
+"op": "key",
+"name": "Down",
+"value": 0
+},
+{
+"op": "key",
+"name": "Down",
+"value": 0
+},
+{
+"op": "key",
+"name": "Enter",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Controls",
+"pitch": 0,
+"flag": true,
+"value": 3
+},
+{
+"op": "uishot",
+"name": "03_controls",
+"value": 45
+},
+{
+"op": "key",
+"name": "Escape",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Main",
+"pitch": 0,
+"flag": false,
+"value": 3
+},
+{
+"op": "key",
+"name": "Up",
+"value": 0
+},
+{
+"op": "key",
+"name": "Enter",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Settings",
+"pitch": 0,
+"flag": true,
+"value": 3
+},
+{
+"op": "setting",
+"name": "RenderScale",
+"value": 75
+},
+{
+"op": "uishot",
+"name": "04_settings_graphics",
+"value": 45
+},
+{
+"op": "key",
+"name": "Down",
+"value": 0
+},
+{
+"op": "key",
+"name": "Down",
+"value": 0
+},
+{
+"op": "key",
+"name": "Right",
+"value": 0
+},
+{
+"op": "setting",
+"name": "RenderScale",
+"value": 100
+},
+{
+"op": "wait",
+"value": 1
+},
+{
+"op": "uishot",
+"name": "05_settings_cinematic",
+"value": 45
+},
+{
+"op": "key",
+"name": "Left",
+"value": 0
+},
+{
+"op": "setting",
+"name": "RenderScale",
+"value": 75
+},
+{
+"op": "key",
+"name": "Down",
+"value": 0
+},
+{
+"op": "key",
+"name": "Left",
+"value": 0
+},
+{
+"op": "setting",
+"name": "RenderScale",
+"value": 70
+},
+{
+"op": "key",
+"name": "Up",
+"value": 0
+},
+{
+"op": "key",
+"name": "Right",
+"value": 0
+},
+{
+"op": "setting",
+"name": "RenderScale",
+"value": 75
+},
+{
+"op": "key",
+"name": "E",
+"value": 0
+},
+{
+"op": "uishot",
+"name": "06_settings_sound",
+"value": 45
+},
+{
+"op": "key",
+"name": "Left",
+"value": 0
+},
+{
+"op": "setting",
+"name": "Volume",
+"value": 0.95
+},
+{
+"op": "key",
+"name": "Right",
+"value": 0
+},
+{
+"op": "setting",
+"name": "Volume",
+"value": 1
+},
+{
+"op": "key",
+"name": "Gamepad_RightShoulder",
+"value": 0
+},
+{
+"op": "uishot",
+"name": "07_settings_controls",
+"value": 45
+},
+{
+"op": "key",
+"name": "E",
+"value": 0
+},
+{
+"op": "uishot",
+"name": "08_settings_display",
+"value": 45
+},
+{
+"op": "key",
+"name": "Escape",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Main",
+"pitch": 0,
+"flag": false,
+"value": 3
+},
+{
+"op": "key",
+"name": "Up",
+"value": 0
+},
+{
+"op": "key",
+"name": "Enter",
+"value": 0
+},
+{
+"op": "menu",
+"name": "None",
+"pitch": 0,
+"flag": false,
+"value": 6
+},
+{
+"op": "input",
+"flag": true
+},
+{
+"op": "wait",
+"value": 3
+},
+{
+"op": "uishot",
+"name": "09_play",
+"value": 45
+},
+{
+"op": "mouse",
+"value": 30,
+"pitch": 0
+},
+{
+"op": "mouse",
+"value": -30,
+"pitch": 12
+},
+{
+"op": "place",
+"p": [
+-6.0,
+1.4,
+0
+],
+"value": 160
+},
+{
+"op": "wait",
+"value": 0.6
+},
+{
+"op": "uishot",
+"name": "10_prompt",
+"value": 45
+},
+{
+"op": "key",
+"name": "H",
+"value": 0
+},
+{
+"op": "setting",
+"name": "bShowKeys",
+"value": 0
+},
+{
+"op": "uishot",
+"name": "11_strip_off",
+"value": 45
+},
+{
+"op": "key",
+"name": "Gamepad_DPad_Down",
+"value": 0
+},
+{
+"op": "setting",
+"name": "bShowKeys",
+"value": 1
+},
+{
+"op": "uishot",
+"name": "12_strip_gamepad",
+"value": 45
+},
+{
+"op": "key",
+"name": "W",
+"value": 0.5
+},
+{
+"op": "key",
+"name": "V",
+"value": 0
+},
+{
+"op": "wait",
+"value": 1.2
+},
+{
+"op": "uishot",
+"name": "13_third",
+"value": 45
+},
+{
+"op": "key",
+"name": "V",
+"value": 0
+},
+{
+"op": "key",
+"name": "Escape",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Pause",
+"pitch": 1,
+"flag": false,
+"value": 3
+},
+{
+"op": "wait",
+"value": 0.6
+},
+{
+"op": "uishot",
+"name": "14_pause",
+"value": 45
+},
+{
+"op": "key",
+"name": "Down",
+"value": 0
+},
+{
+"op": "key",
+"name": "Enter",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Settings",
+"pitch": 1,
+"flag": false,
+"value": 3
+},
+{
+"op": "uishot",
+"name": "15_pause_settings",
+"value": 45
+},
+{
+"op": "key",
+"name": "Escape",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Pause",
+"pitch": 1,
+"flag": false,
+"value": 3
+},
+{
+"op": "key",
+"name": "Escape",
+"value": 0
+},
+{
+"op": "menu",
+"name": "None",
+"pitch": 0,
+"flag": false,
+"value": 3
+},
+{
+"op": "wait",
+"value": 0.5
+},
+{
+"op": "key",
+"name": "Gamepad_Special_Right",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Pause",
+"pitch": 1,
+"flag": false,
+"value": 3
+},
+{
+"op": "key",
+"name": "Up",
+"value": 0
+},
+{
+"op": "key",
+"name": "Enter",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Confirm",
+"pitch": 1,
+"flag": false,
+"value": 3
+},
+{
+"op": "uishot",
+"name": "16_confirm",
+"value": 45
+},
+{
+"op": "key",
+"name": "Enter",
+"value": 0
+},
+{
+"op": "menu",
+"name": "Pause",
+"pitch": 1,
+"flag": false,
+"value": 3
+},
+{
+"op": "key",
+"name": "Gamepad_FaceButton_Right",
+"value": 0
+},
+{
+"op": "menu",
+"name": "None",
+"pitch": 0,
+"flag": false,
+"value": 3
+},
+{
+"op": "fire",
+"name": "Escaped"
+},
+{
+"op": "menu",
+"name": "Ending",
+"pitch": 0,
+"flag": false,
+"value": 5
+},
+{
+"op": "wait",
+"value": 1
+},
+{
+"op": "uishot",
+"name": "17_ending",
+"value": 45
+}
+]

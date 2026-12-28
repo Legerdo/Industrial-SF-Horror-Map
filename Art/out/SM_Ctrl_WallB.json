@@ -1,0 +1,35 @@
+{
+ "name": "SM_Ctrl_WallB",
+ "tris": 83912,
+ "verts": 47281,
+ "min": [
+  -1.2597999572753906,
+  -0.22689999639987946,
+  0.0
+ ],
+ "max": [
+  1.2575000524520874,
+  0.3199999928474426,
+  3.5006000995635986
+ ],
+ "slots": [
+  "PaintDark",
+  "PlasticGrey",
+  "SteelDark",
+  "PaintRed",
+  "SteelGalv",
+  "Rubber",
+  "PaintBlue",
+  "PaintGrey",
+  "PlasticBlack",
+  "SteelRaw",
+  "Paper",
+  "PaintGreen",
+  "PaintAccent",
+  "Brass"
+ ],
+ "nanite": true,
+ "collision": 2,
+ "pivot": "bottom centre, y = 0",
+ "counter_z": 0.94
+}

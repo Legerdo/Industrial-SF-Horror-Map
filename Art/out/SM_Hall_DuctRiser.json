@@ -1,0 +1,31 @@
+{
+ "name": "SM_Hall_DuctRiser",
+ "tris": 78212,
+ "verts": 43346,
+ "min": [
+  -0.7450000047683716,
+  -0.7946000099182129,
+  0.0010000000474974513
+ ],
+ "max": [
+  2.490000009536743,
+  -0.04399999976158142,
+  12.1899995803833
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "PlasticBlack",
+  "SteelGalv",
+  "Rubber",
+  "PaintGrey",
+  "SteelRaw",
+  "PaintBlue",
+  "PaintWhite",
+  "PaintRed",
+  "EmisAmber",
+  "Brass"
+ ],
+ "nanite": true,
+ "collision": 2
+}

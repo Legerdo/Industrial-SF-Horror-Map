@@ -1,0 +1,278 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "wait",
+"value": 2
+},
+{
+"op": "place",
+"p": [
+1.6,
+0.25,
+0
+],
+"value": 1,
+"pitch": -2
+},
+{
+"op": "burst",
+"name": "02_spine_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+1.6,
+0.25,
+0
+],
+"value": 1,
+"pitch": -2
+},
+{
+"op": "burst",
+"name": "02_spine_move",
+"value": 14,
+"pitch": 25
+},
+{
+"op": "place",
+"p": [
+18.5,
+-3.2,
+0
+],
+"value": -62,
+"pitch": -4
+},
+{
+"op": "burst",
+"name": "05_vestibule_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+18.5,
+-3.2,
+0
+],
+"value": -62,
+"pitch": -4
+},
+{
+"op": "burst",
+"name": "05_vestibule_move",
+"value": 14,
+"pitch": 25
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "burst",
+"name": "07_pumps_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "burst",
+"name": "07_pumps_move",
+"value": 14,
+"pitch": 25
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "burst",
+"name": "11_hall_low_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "burst",
+"name": "11_hall_low_move",
+"value": 14,
+"pitch": 25
+},
+{
+"op": "place",
+"p": [
+24.8,
+14.6,
+0
+],
+"value": 172,
+"pitch": 6
+},
+{
+"op": "burst",
+"name": "13_hall_ring_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+24.8,
+14.6,
+0
+],
+"value": 172,
+"pitch": 6
+},
+{
+"op": "burst",
+"name": "13_hall_ring_move",
+"value": 14,
+"pitch": 25
+},
+{
+"op": "place",
+"p": [
+38.6,
+21.4,
+4.5
+],
+"value": 222,
+"pitch": -4
+},
+{
+"op": "burst",
+"name": "15_control_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+38.6,
+21.4,
+4.5
+],
+"value": 222,
+"pitch": -4
+},
+{
+"op": "burst",
+"name": "15_control_move",
+"value": 14,
+"pitch": 25
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "burst",
+"name": "18_lab_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "burst",
+"name": "18_lab_move",
+"value": 14,
+"pitch": 25
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "burst",
+"name": "19_quarantine_still",
+"value": 14,
+"pitch": 0
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "burst",
+"name": "19_quarantine_move",
+"value": 14,
+"pitch": 25
+}
+]

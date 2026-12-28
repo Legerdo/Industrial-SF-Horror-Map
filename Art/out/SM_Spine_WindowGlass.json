@@ -1,0 +1,20 @@
+{
+ "name": "SM_Spine_WindowGlass",
+ "tris": 844,
+ "verts": 424,
+ "min": [
+  -0.75,
+  2.007999897003174,
+  1.125
+ ],
+ "max": [
+  0.75,
+  2.0320000648498535,
+  1.975000023841858
+ ],
+ "slots": [
+  "Glass"
+ ],
+ "nanite": false,
+ "collision": 0
+}

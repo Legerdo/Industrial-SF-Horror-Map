@@ -1,0 +1,30 @@
+{
+ "name": "SM_Light_Work",
+ "tris": 24872,
+ "verts": 13080,
+ "min": [
+  -0.4278999865055084,
+  -0.26019999384880066,
+  0.0
+ ],
+ "max": [
+  0.7418000102043152,
+  0.4893999993801117,
+  1.7927000522613525
+ ],
+ "slots": [
+  "PaintAccent",
+  "SteelRaw",
+  "PlasticBlack",
+  "Rubber",
+  "SteelGalv",
+  "SteelDark",
+  "PaintDark",
+  "EmisWarm",
+  "PaintGrey",
+  "PaintBlue",
+  "Brass"
+ ],
+ "nanite": true,
+ "collision": 2
+}

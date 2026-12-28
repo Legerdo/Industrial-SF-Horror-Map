@@ -1,0 +1,31 @@
+{
+ "name": "SM_Spine_WallHatch",
+ "tris": 45280,
+ "verts": 23660,
+ "min": [
+  -1.25,
+  1.2934999465942383,
+  -0.0560000017285347
+ ],
+ "max": [
+  1.25,
+  2.4600000381469727,
+  3.1700000762939453
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "Rubber",
+  "SteelGalv",
+  "PaintRed",
+  "PaintGrey",
+  "PaintAccent",
+  "SteelRaw",
+  "PlasticGrey",
+  "PlasticBlack",
+  "EmisAmber",
+  "FloorPlate"
+ ],
+ "nanite": true,
+ "collision": 4
+}

@@ -1,0 +1,368 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.BodyInRays 0"
+},
+{
+"op": "wait",
+"value": 2
+},
+{
+"op": "place",
+"p": [
+1.6,
+0.25,
+0
+],
+"value": 1,
+"pitch": -2
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "shot",
+"name": "02_spine_lit",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 3"
+},
+{
+"op": "shot",
+"name": "02_spine_scene",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 6"
+},
+{
+"op": "shot",
+"name": "02_spine_geo",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 5"
+},
+{
+"op": "shot",
+"name": "02_spine_cache",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 4"
+},
+{
+"op": "shot",
+"name": "02_spine_refl",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "shot",
+"name": "07_pumps_lit",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 3"
+},
+{
+"op": "shot",
+"name": "07_pumps_scene",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 6"
+},
+{
+"op": "shot",
+"name": "07_pumps_geo",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 5"
+},
+{
+"op": "shot",
+"name": "07_pumps_cache",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 4"
+},
+{
+"op": "shot",
+"name": "07_pumps_refl",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "shot",
+"name": "11_hall_low_lit",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 3"
+},
+{
+"op": "shot",
+"name": "11_hall_low_scene",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 6"
+},
+{
+"op": "shot",
+"name": "11_hall_low_geo",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 5"
+},
+{
+"op": "shot",
+"name": "11_hall_low_cache",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 4"
+},
+{
+"op": "shot",
+"name": "11_hall_low_refl",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "place",
+"p": [
+24.8,
+14.6,
+0
+],
+"value": 172,
+"pitch": 6
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "shot",
+"name": "13_hall_ring_lit",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 3"
+},
+{
+"op": "shot",
+"name": "13_hall_ring_scene",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 6"
+},
+{
+"op": "shot",
+"name": "13_hall_ring_geo",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 5"
+},
+{
+"op": "shot",
+"name": "13_hall_ring_cache",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 4"
+},
+{
+"op": "shot",
+"name": "13_hall_ring_refl",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "place",
+"p": [
+38.6,
+21.4,
+4.5
+],
+"value": 222,
+"pitch": -4
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "shot",
+"name": "15_control_lit",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 3"
+},
+{
+"op": "shot",
+"name": "15_control_scene",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 6"
+},
+{
+"op": "shot",
+"name": "15_control_geo",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 5"
+},
+{
+"op": "shot",
+"name": "15_control_cache",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 4"
+},
+{
+"op": "shot",
+"name": "15_control_refl",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+},
+{
+"op": "shot",
+"name": "18_lab_lit",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 3"
+},
+{
+"op": "shot",
+"name": "18_lab_scene",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 6"
+},
+{
+"op": "shot",
+"name": "18_lab_geo",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 5"
+},
+{
+"op": "shot",
+"name": "18_lab_cache",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 4"
+},
+{
+"op": "shot",
+"name": "18_lab_refl",
+"value": 50
+},
+{
+"op": "console",
+"name": "r.Lumen.Visualize 0"
+}
+]

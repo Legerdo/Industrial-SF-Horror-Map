@@ -1,0 +1,37 @@
+{
+ "name": "SM_Prop_Workbench",
+ "tris": 94622,
+ "verts": 51634,
+ "min": [
+  -1.0049999952316284,
+  -0.38580000400543213,
+  0.0
+ ],
+ "max": [
+  1.0049999952316284,
+  0.375,
+  2.002000093460083
+ ],
+ "slots": [
+  "PaintGreen",
+  "SteelDark",
+  "PaintDark",
+  "SteelRaw",
+  "SteelGalv",
+  "Sign",
+  "Rubber",
+  "Fabric",
+  "PaintGrey",
+  "PlasticBlack",
+  "PaintWhite",
+  "Lens",
+  "PaintAccent",
+  "Paper",
+  "PaintRed",
+  "PlasticGrey",
+  "Brass",
+  "PaintBlue"
+ ],
+ "nanite": true,
+ "collision": 2
+}

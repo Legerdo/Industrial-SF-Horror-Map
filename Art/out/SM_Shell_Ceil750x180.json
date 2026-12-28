@@ -1,0 +1,23 @@
+{
+ "name": "SM_Shell_Ceil750x180",
+ "tris": 19112,
+ "verts": 9576,
+ "min": [
+  -3.75,
+  -0.8999999761581421,
+  -0.21400000154972076
+ ],
+ "max": [
+  3.75,
+  0.8999999761581421,
+  0.10000000149011612
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "PaintRed",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 1
+}

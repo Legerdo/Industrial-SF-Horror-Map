@@ -1,0 +1,21 @@
+{
+ "name": "SM_Hall_WallMidC_Glazing",
+ "tris": 116,
+ "verts": 60,
+ "min": [
+  -0.07000000029802322,
+  -0.0949999988079071,
+  1.840000033378601
+ ],
+ "max": [
+  0.33000001311302185,
+  -0.09099999815225601,
+  2.0399999618530273
+ ],
+ "slots": [
+  "Glass"
+ ],
+ "nanite": false,
+ "collision": 0,
+ "glazing_of": "SM_Hall_WallMidC"
+}

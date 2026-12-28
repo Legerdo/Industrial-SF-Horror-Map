@@ -1,0 +1,29 @@
+{
+ "name": "SM_Lab_CoreRack",
+ "tris": 66391,
+ "verts": 33690,
+ "min": [
+  -0.6600000262260437,
+  -0.29249998927116394,
+  0.0
+ ],
+ "max": [
+  0.6600000262260437,
+  0.28999999165534973,
+  2.0209999084472656
+ ],
+ "slots": [
+  "Stainless",
+  "SteelRaw",
+  "PlasticGrey",
+  "Sign",
+  "PaintBlue",
+  "PaintAccent",
+  "PaintRed",
+  "Lens",
+  "Growth",
+  "PaintWhite"
+ ],
+ "nanite": true,
+ "collision": 1
+}

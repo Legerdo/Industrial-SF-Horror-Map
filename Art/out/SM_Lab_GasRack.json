@@ -1,0 +1,33 @@
+{
+ "name": "SM_Lab_GasRack",
+ "tris": 46988,
+ "verts": 24451,
+ "min": [
+  -0.5049999952316284,
+  -0.21250000596046448,
+  -0.004999999888241291
+ ],
+ "max": [
+  0.5049999952316284,
+  0.21250000596046448,
+  1.8550000190734863
+ ],
+ "slots": [
+  "PaintGrey",
+  "SteelDark",
+  "PaintGreen",
+  "PaintAccent",
+  "Sign",
+  "Brass",
+  "SteelRaw",
+  "PaintBlue",
+  "PlasticBlack",
+  "Stainless",
+  "PaintWhite",
+  "PaintRed",
+  "SteelGalv",
+  "Copper"
+ ],
+ "nanite": true,
+ "collision": 2
+}

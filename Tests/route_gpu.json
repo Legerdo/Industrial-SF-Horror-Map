@@ -1,0 +1,174 @@
+[
+{
+"op": "hud",
+"flag": true
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "wait",
+"value": 10
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": 0
+},
+{
+"op": "zone",
+"name": "19+0"
+},
+{
+"op": "wait",
+"value": 1.0
+},
+{
+"op": "console",
+"name": "ProfileGPU"
+},
+{
+"op": "wait",
+"value": 0.4
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 148,
+"pitch": 0
+},
+{
+"op": "zone",
+"name": "19+90"
+},
+{
+"op": "wait",
+"value": 1.0
+},
+{
+"op": "console",
+"name": "ProfileGPU"
+},
+{
+"op": "wait",
+"value": 0.4
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 238,
+"pitch": 0
+},
+{
+"op": "zone",
+"name": "19+180"
+},
+{
+"op": "wait",
+"value": 1.0
+},
+{
+"op": "console",
+"name": "ProfileGPU"
+},
+{
+"op": "wait",
+"value": 0.4
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 328,
+"pitch": 0
+},
+{
+"op": "zone",
+"name": "19+270"
+},
+{
+"op": "wait",
+"value": 1.0
+},
+{
+"op": "console",
+"name": "ProfileGPU"
+},
+{
+"op": "wait",
+"value": 0.4
+},
+{
+"op": "place",
+"p": [
+35.0,
+15.4,
+4.5
+],
+"value": 276,
+"pitch": 0
+},
+{
+"op": "zone",
+"name": "16+90"
+},
+{
+"op": "wait",
+"value": 1.0
+},
+{
+"op": "console",
+"name": "ProfileGPU"
+},
+{
+"op": "wait",
+"value": 0.4
+},
+{
+"op": "place",
+"p": [
+18.75,
+3.1,
+-4
+],
+"value": 90,
+"pitch": 0
+},
+{
+"op": "zone",
+"name": "10+0"
+},
+{
+"op": "wait",
+"value": 1.0
+},
+{
+"op": "console",
+"name": "ProfileGPU"
+},
+{
+"op": "wait",
+"value": 0.4
+}
+]

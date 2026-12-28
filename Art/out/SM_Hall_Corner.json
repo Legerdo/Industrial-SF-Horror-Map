@@ -1,0 +1,27 @@
+{
+ "name": "SM_Hall_Corner",
+ "tris": 57115,
+ "verts": 31112,
+ "min": [
+  -0.019999999552965164,
+  -0.6899999976158142,
+  -0.004999999888241291
+ ],
+ "max": [
+  0.6899999976158142,
+  0.019999999552965164,
+  18.002500534057617
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintGrey",
+  "SteelDark",
+  "PaintAccent",
+  "SteelGalv",
+  "Rubber",
+  "SteelRaw",
+  "PaintBlue"
+ ],
+ "nanite": true,
+ "collision": 3
+}

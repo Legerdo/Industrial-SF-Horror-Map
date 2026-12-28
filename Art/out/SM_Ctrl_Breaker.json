@@ -1,0 +1,47 @@
+{
+ "name": "SM_Ctrl_Breaker",
+ "tris": 83462,
+ "verts": 46225,
+ "min": [
+  -0.800000011920929,
+  -0.4830000102519989,
+  -0.0024999999441206455
+ ],
+ "max": [
+  0.800000011920929,
+  0.3012999892234802,
+  2.197999954223633
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "PlasticBlack",
+  "PaintGreen",
+  "SteelRaw",
+  "EmisAmber",
+  "PlasticGrey",
+  "Copper",
+  "PaintAccent",
+  "PaintBlue",
+  "Brass",
+  "Sign",
+  "EmisRed",
+  "Paper",
+  "EmisGreen",
+  "Lens",
+  "PaintRed",
+  "Rubber",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 1,
+ "pivot": "floor centre",
+ "lever_pivot": [
+  0,
+  -0.375,
+  1.16
+ ],
+ "lever_deg_on": 12,
+ "lever_deg_off": 160,
+ "lever_axis": "Blender +X, swings through the front (-Y)"
+}

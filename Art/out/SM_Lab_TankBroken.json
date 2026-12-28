@@ -1,0 +1,39 @@
+{
+ "name": "SM_Lab_TankBroken",
+ "tris": 221870,
+ "verts": 114107,
+ "min": [
+  -1.169700026512146,
+  -1.2861000299453735,
+  -0.032499998807907104
+ ],
+ "max": [
+  1.218999981880188,
+  0.6499999761581421,
+  2.671799898147583
+ ],
+ "slots": [
+  "Epoxy",
+  "Stainless",
+  "SteelDark",
+  "Rubber",
+  "SteelRaw",
+  "PaintBlue",
+  "PlasticBlack",
+  "PaintAccent",
+  "PaintWhite",
+  "PaintRed",
+  "Brass",
+  "Screen",
+  "EmisRed",
+  "EmisAmber",
+  "Paper",
+  "Sign",
+  "Lens",
+  "PaintDark",
+  "Growth",
+  "Glass"
+ ],
+ "nanite": false,
+ "collision": 4
+}

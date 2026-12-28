@@ -1,0 +1,31 @@
+{
+ "name": "SM_Spine_CeilB",
+ "tris": 55687,
+ "verts": 29050,
+ "min": [
+  -1.2529000043869019,
+  -1.9700000286102295,
+  2.1517999172210693
+ ],
+ "max": [
+  1.2526999711990356,
+  1.9700000286102295,
+  3.190000057220459
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelGalv",
+  "SteelDark",
+  "SteelRaw",
+  "PaintGrey",
+  "PlasticBlack",
+  "PaintRed",
+  "Brass",
+  "PlasticGrey",
+  "Rubber",
+  "PaintBlue",
+  "Copper"
+ ],
+ "nanite": true,
+ "collision": 1
+}

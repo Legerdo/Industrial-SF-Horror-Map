@@ -1,0 +1,21 @@
+{
+ "name": "SM_Ctrl_GlazingGlass",
+ "tris": 2024,
+ "verts": 1016,
+ "min": [
+  -1.125,
+  0.05009999871253967,
+  0.8496999740600586
+ ],
+ "max": [
+  1.125,
+  0.3921000063419342,
+  2.9730000495910645
+ ],
+ "slots": [
+  "Glass"
+ ],
+ "nanite": false,
+ "collision": 0,
+ "pivot": "same origin as SM_Ctrl_Glazing"
+}

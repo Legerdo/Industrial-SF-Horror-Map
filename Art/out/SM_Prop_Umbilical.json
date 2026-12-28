@@ -1,0 +1,25 @@
+{
+ "name": "SM_Prop_Umbilical",
+ "tris": 22550,
+ "verts": 11343,
+ "min": [
+  -0.2791999876499176,
+  -0.24709999561309814,
+  -0.004100000020116568
+ ],
+ "max": [
+  0.23909999430179596,
+  0.3555999994277954,
+  0.10790000110864639
+ ],
+ "slots": [
+  "Rubber",
+  "PaintAccent",
+  "Brass",
+  "SteelRaw",
+  "SteelDark",
+  "Fabric"
+ ],
+ "nanite": true,
+ "collision": 0
+}

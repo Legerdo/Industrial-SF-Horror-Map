@@ -1,0 +1,41 @@
+{
+ "name": "SM_Hall_WallLow",
+ "tris": 108931,
+ "verts": 57218,
+ "min": [
+  -2.505000114440918,
+  -0.15449999272823334,
+  -0.029999999329447746
+ ],
+ "max": [
+  2.505000114440918,
+  0.5,
+  4.0
+ ],
+ "slots": [
+  "PaintDark",
+  "Concrete",
+  "Rust",
+  "PlasticGrey",
+  "SteelGalv",
+  "SteelDark",
+  "Rubber",
+  "PaintGrey",
+  "PaintBlue",
+  "Brass",
+  "SteelRaw",
+  "Stainless",
+  "PaintWhite",
+  "PlasticBlack",
+  "PaintRed",
+  "PaintGreen",
+  "Foil",
+  "Copper",
+  "EmisGreen",
+  "EmisRed",
+  "Sign",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 4
+}

@@ -1,0 +1,772 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "wait",
+"value": 8
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 67"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r67"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 75"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r75"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 85"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r85"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 67"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r67"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 75"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r75"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 85"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r85"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+28.0,
+19.9,
+4.5
+],
+"value": 208,
+"pitch": -10
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 67"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r67"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 75"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r75"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 85"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r85"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 67"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r67"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 75"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r75"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 85"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r85"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "epic"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 67"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r67"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 75"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r75"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 85"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "r85"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 100"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "native"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+}
+]

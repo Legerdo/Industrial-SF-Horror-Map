@@ -1,0 +1,32 @@
+{
+ "name": "SM_Sep_ArcPipeUp",
+ "tris": 30576,
+ "verts": 16531,
+ "min": [
+  2.3965001106262207,
+  -0.3630000054836273,
+  11.185400009155273
+ ],
+ "max": [
+  5.9629998207092285,
+  0.3630000054836273,
+  18.049999237060547
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelRaw",
+  "SteelDark",
+  "Rubber",
+  "PaintGreen",
+  "PaintWhite",
+  "Foil",
+  "Brass",
+  "PaintRed",
+  "PaintBlue",
+  "Stainless",
+  "PaintDark",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 4
+}

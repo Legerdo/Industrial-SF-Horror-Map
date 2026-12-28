@@ -1,0 +1,38 @@
+{
+ "name": "SM_Flood_Mast",
+ "tris": 111582,
+ "verts": 56779,
+ "min": [
+  -0.7724000215530396,
+  -0.5720000267028809,
+  0.0
+ ],
+ "max": [
+  0.7724000215530396,
+  0.5600000023841858,
+  3.350399971008301
+ ],
+ "slots": [
+  "PaintDark",
+  "Rubber",
+  "FloorPlate",
+  "SteelDark",
+  "PaintGreen",
+  "PlasticBlack",
+  "Sign",
+  "SteelRaw",
+  "PaintGrey",
+  "PaintRed",
+  "EmisAmber",
+  "Lens",
+  "PlasticGrey",
+  "SteelGalv",
+  "PaintAccent",
+  "Stainless",
+  "EmisWarm",
+  "Brass",
+  "PaintBlue"
+ ],
+ "nanite": true,
+ "collision": 4
+}

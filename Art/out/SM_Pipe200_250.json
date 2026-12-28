@@ -1,0 +1,27 @@
+{
+ "name": "SM_Pipe200_250",
+ "tris": 25074,
+ "verts": 13705,
+ "min": [
+  -0.0,
+  -0.2378000020980835,
+  -0.1704999953508377
+ ],
+ "max": [
+  2.5,
+  0.1704999953508377,
+  0.1704999953508377
+ ],
+ "slots": [
+  "SteelGalv",
+  "PaintGreen",
+  "PaintWhite",
+  "SteelDark",
+  "SteelRaw",
+  "Brass",
+  "PaintAccent",
+  "Stainless"
+ ],
+ "nanite": true,
+ "collision": 1
+}

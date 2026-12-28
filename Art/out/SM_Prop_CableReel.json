@@ -1,0 +1,28 @@
+{
+ "name": "SM_Prop_CableReel",
+ "tris": 40140,
+ "verts": 20425,
+ "min": [
+  -0.28450000286102295,
+  -0.4544000029563904,
+  -0.002099999925121665
+ ],
+ "max": [
+  0.33799999952316284,
+  0.265500009059906,
+  0.5864999890327454
+ ],
+ "slots": [
+  "PaintAccent",
+  "SteelRaw",
+  "SteelDark",
+  "Rubber",
+  "PaintDark",
+  "PaintBlue",
+  "Brass",
+  "PlasticBlack",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 1
+}

@@ -1,0 +1,26 @@
+{
+ "name": "SM_Lab_Floor",
+ "tris": 6346,
+ "verts": 3242,
+ "min": [
+  -1.25,
+  -1.252500057220459,
+  -0.10599999874830246
+ ],
+ "max": [
+  1.25,
+  1.252500057220459,
+  0.0013000000035390258
+ ],
+ "slots": [
+  "Concrete",
+  "Epoxy",
+  "PlasticGrey",
+  "Stainless",
+  "FloorPlate",
+  "SteelDark",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 1
+}

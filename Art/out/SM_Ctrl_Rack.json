@@ -1,0 +1,38 @@
+{
+ "name": "SM_Ctrl_Rack",
+ "tris": 58034,
+ "verts": 34537,
+ "min": [
+  -0.40799999237060547,
+  -0.3009999990463257,
+  0.0
+ ],
+ "max": [
+  0.40799999237060547,
+  0.30399999022483826,
+  2.111999988555908
+ ],
+ "slots": [
+  "PlasticBlack",
+  "SteelDark",
+  "PaintGreen",
+  "SteelRaw",
+  "PaintDark",
+  "PaintGrey",
+  "EmisGreen",
+  "PlasticGrey",
+  "Paper",
+  "Lens",
+  "PaintAccent",
+  "EmisAmber",
+  "Brass",
+  "PaintBlue",
+  "PaintRed",
+  "SteelGalv",
+  "Rubber",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 1,
+ "pivot": "floor centre"
+}

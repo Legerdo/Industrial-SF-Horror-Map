@@ -1,0 +1,25 @@
+{
+ "name": "SM_Prop_Clipboard",
+ "tris": 2636,
+ "verts": 1551,
+ "min": [
+  -0.11599999666213989,
+  -0.16590000689029694,
+  -0.0044999998062849045
+ ],
+ "max": [
+  0.11599999666213989,
+  0.17419999837875366,
+  0.01850000023841858
+ ],
+ "slots": [
+  "PlasticBlack",
+  "Paper",
+  "Sign",
+  "SteelRaw",
+  "PaintBlue",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 0
+}

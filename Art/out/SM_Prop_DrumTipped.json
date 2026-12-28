@@ -1,0 +1,25 @@
+{
+ "name": "SM_Prop_DrumTipped",
+ "tris": 42451,
+ "verts": 21842,
+ "min": [
+  -0.6122000217437744,
+  -0.6766999959945679,
+  0.0
+ ],
+ "max": [
+  0.9717000126838684,
+  0.4147000014781952,
+  0.597599983215332
+ ],
+ "slots": [
+  "PaintBlue",
+  "Rust",
+  "Sign",
+  "SteelGalv",
+  "SteelDark",
+  "SteelRaw"
+ ],
+ "nanite": true,
+ "collision": 1
+}

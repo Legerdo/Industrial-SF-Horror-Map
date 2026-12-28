@@ -1,0 +1,24 @@
+{
+ "name": "SM_Prop_Ladder",
+ "tris": 14080,
+ "verts": 7288,
+ "min": [
+  -0.2264000028371811,
+  -0.7653999924659729,
+  0.0013000000035390258
+ ],
+ "max": [
+  0.2264000028371811,
+  -0.0026000000070780516,
+  2.5353000164031982
+ ],
+ "slots": [
+  "SteelGalv",
+  "PaintDark",
+  "Rubber",
+  "SteelDark",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 0
+}

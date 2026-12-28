@@ -1,0 +1,40 @@
+{
+ "name": "SM_Lab_WallB",
+ "tris": 89292,
+ "verts": 46434,
+ "min": [
+  -1.2599999904632568,
+  -0.31779998540878296,
+  -0.004999999888241291
+ ],
+ "max": [
+  1.2599999904632568,
+  0.5,
+  3.7144999504089355
+ ],
+ "slots": [
+  "Epoxy",
+  "Stainless",
+  "PlasticBlack",
+  "PaintDark",
+  "PaintBlue",
+  "Copper",
+  "SteelGalv",
+  "SteelRaw",
+  "PlasticGrey",
+  "PaintGrey",
+  "PaintWhite",
+  "EmisWhite",
+  "PaintRed",
+  "Sign",
+  "SteelDark",
+  "Rubber",
+  "Lens",
+  "PaintAccent",
+  "EmisRed",
+  "PaintGreen",
+  "Paper"
+ ],
+ "nanite": true,
+ "collision": 3
+}

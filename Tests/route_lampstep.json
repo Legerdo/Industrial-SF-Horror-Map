@@ -1,0 +1,125 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "wait",
+"value": 1
+},
+{
+"op": "place",
+"p": [
+1.6,
+0.25,
+0
+],
+"value": 1,
+"pitch": -2
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "burst",
+"name": "02_spine_on",
+"value": 2
+},
+{
+"op": "console",
+"name": "bw.LampHold 0"
+},
+{
+"op": "follow",
+"name": "02_spine_off",
+"value": 24
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "follow",
+"name": "02_spine_back",
+"value": 24
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "burst",
+"name": "07_pumps_on",
+"value": 2
+},
+{
+"op": "console",
+"name": "bw.LampHold 0"
+},
+{
+"op": "follow",
+"name": "07_pumps_off",
+"value": 24
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "follow",
+"name": "07_pumps_back",
+"value": 24
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "burst",
+"name": "19_quarantine_on",
+"value": 2
+},
+{
+"op": "console",
+"name": "bw.LampHold 0"
+},
+{
+"op": "follow",
+"name": "19_quarantine_off",
+"value": 24
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "follow",
+"name": "19_quarantine_back",
+"value": 24
+}
+]

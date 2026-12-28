@@ -1,0 +1,758 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "wait",
+"value": 8
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "final"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 350"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "probes350"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 4"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 1200"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "scene4"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "rough2"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "front1"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 148,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "final"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 350"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "probes350"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 4"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 1200"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "scene4"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "rough2"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "front1"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+18.75,
+3.1,
+-4
+],
+"value": 90,
+"pitch": 14
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "final"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 350"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "probes350"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 4"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 1200"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "scene4"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "rough2"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "front1"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+18.75,
+3.1,
+-4
+],
+"value": 180,
+"pitch": 14
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "final"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 350"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "probes350"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 4"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget 1200"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "scene4"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.LumenScene.DirectLighting.UpdateFactor 8"
+},
+{
+"op": "console",
+"name": "r.LumenScene.Radiosity.UpdateFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "rough2"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "front1"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+}
+]

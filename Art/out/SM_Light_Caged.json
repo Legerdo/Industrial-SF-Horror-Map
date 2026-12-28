@@ -1,0 +1,28 @@
+{
+ "name": "SM_Light_Caged",
+ "tris": 19670,
+ "verts": 10599,
+ "min": [
+  -0.10750000178813934,
+  -0.14190000295639038,
+  -0.17249999940395355
+ ],
+ "max": [
+  0.10750000178813934,
+  0.15850000083446503,
+  0.4018000066280365
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelRaw",
+  "Rubber",
+  "Lens",
+  "Fabric",
+  "EmisWarm",
+  "PlasticBlack",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 0
+}

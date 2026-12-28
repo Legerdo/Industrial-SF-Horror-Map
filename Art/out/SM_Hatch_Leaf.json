@@ -1,0 +1,27 @@
+{
+ "name": "SM_Hatch_Leaf",
+ "tris": 39017,
+ "verts": 20603,
+ "min": [
+  -0.054999999701976776,
+  -0.18080000579357147,
+  0.02199999988079071
+ ],
+ "max": [
+  1.0549999475479126,
+  0.09669999778270721,
+  1.9800000190734863
+ ],
+ "slots": [
+  "PaintGrey",
+  "SteelDark",
+  "PaintDark",
+  "SteelRaw",
+  "PaintAccent",
+  "Sign",
+  "Lens"
+ ],
+ "nanite": true,
+ "collision": 1,
+ "hinge": "Z axis at origin, opens towards -Y (negative rotation about Blender Z), 0..105 deg"
+}

@@ -1,0 +1,24 @@
+{
+ "name": "SM_Ladder_400",
+ "tris": 56443,
+ "verts": 29526,
+ "min": [
+  -0.3675000071525574,
+  -0.9150000214576721,
+  0.0
+ ],
+ "max": [
+  0.3675000071525574,
+  0.0925000011920929,
+  5.111000061035156
+ ],
+ "slots": [
+  "PaintAccent",
+  "SteelDark",
+  "PaintDark",
+  "SteelRaw",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 2
+}

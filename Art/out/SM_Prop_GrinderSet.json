@@ -1,0 +1,31 @@
+{
+ "name": "SM_Prop_GrinderSet",
+ "tris": 20351,
+ "verts": 10653,
+ "min": [
+  -0.29750001430511475,
+  -0.2549999952316284,
+  0.0
+ ],
+ "max": [
+  0.390500009059906,
+  0.3100999891757965,
+  0.1761000007390976
+ ],
+ "slots": [
+  "PlasticBlack",
+  "SteelRaw",
+  "SteelDark",
+  "Paper",
+  "SteelGalv",
+  "PaintAccent",
+  "PaintGreen",
+  "Rubber",
+  "Brass",
+  "Rust",
+  "Lens",
+  "Fabric"
+ ],
+ "nanite": true,
+ "collision": 0
+}

@@ -1,0 +1,24 @@
+{
+ "name": "SM_Hall_WallMidGlazing",
+ "tris": 36928,
+ "verts": 19527,
+ "min": [
+  -2.502500057220459,
+  -0.3179999887943268,
+  -0.0024999999441206455
+ ],
+ "max": [
+  2.502500057220459,
+  0.5015000104904175,
+  4.5
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintAccent",
+  "SteelDark",
+  "PaintGrey",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 4
+}

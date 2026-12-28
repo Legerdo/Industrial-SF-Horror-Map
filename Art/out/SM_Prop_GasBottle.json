@@ -1,0 +1,27 @@
+{
+ "name": "SM_Prop_GasBottle",
+ "tris": 15906,
+ "verts": 8164,
+ "min": [
+  -0.11749999970197678,
+  -0.11760000139474869,
+  0.0
+ ],
+ "max": [
+  0.11749999970197678,
+  0.11749999970197678,
+  1.5621000528335571
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintWhite",
+  "SteelRaw",
+  "Brass",
+  "PaintAccent",
+  "SteelDark",
+  "Sign",
+  "Rubber"
+ ],
+ "nanite": true,
+ "collision": 1
+}

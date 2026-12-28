@@ -1,0 +1,37 @@
+{
+ "name": "SM_Sep_Base",
+ "tris": 256830,
+ "verts": 143615,
+ "min": [
+  -3.415299892425537,
+  -3.415299892425537,
+  -1.0800000429153442
+ ],
+ "max": [
+  3.415299892425537,
+  3.415299892425537,
+  4.199999809265137
+ ],
+ "slots": [
+  "Concrete",
+  "Rubber",
+  "SteelDark",
+  "PaintDark",
+  "SteelRaw",
+  "PaintGrey",
+  "PlasticBlack",
+  "Sign",
+  "SteelGalv",
+  "Brass",
+  "PaintRed",
+  "PaintGreen",
+  "PaintWhite",
+  "Stainless",
+  "PaintAccent",
+  "PaintBlue",
+  "EmisGreen",
+  "Foil"
+ ],
+ "nanite": true,
+ "collision": 27
+}

@@ -1,0 +1,25 @@
+{
+ "name": "SM_Cable_Droop25",
+ "tris": 8516,
+ "verts": 4338,
+ "min": [
+  -1.2569999694824219,
+  -0.07599999755620956,
+  -0.5601000189781189
+ ],
+ "max": [
+  1.2568999528884888,
+  0.07580000162124634,
+  0.0
+ ],
+ "slots": [
+  "Rubber",
+  "PlasticGrey",
+  "PaintRed",
+  "PlasticBlack",
+  "SteelGalv",
+  "SteelDark"
+ ],
+ "nanite": true,
+ "collision": 0
+}

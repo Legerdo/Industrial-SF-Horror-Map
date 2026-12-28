@@ -1,0 +1,29 @@
+{
+ "name": "SM_PG_WallPlain",
+ "tris": 82422,
+ "verts": 42165,
+ "min": [
+  -1.252500057220459,
+  -0.10999999940395355,
+  0.0
+ ],
+ "max": [
+  1.252500057220459,
+  0.27000001072883606,
+  3.4000000953674316
+ ],
+ "slots": [
+  "PaintGrey",
+  "PaintDark",
+  "Concrete",
+  "PaintAccent",
+  "SteelDark",
+  "PaintGreen",
+  "SteelGalv",
+  "Rubber",
+  "PlasticBlack",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 2
+}

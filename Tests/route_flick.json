@@ -1,0 +1,59 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "wait",
+"value": 3
+},
+{
+"op": "place",
+"p": [
+1.6,
+0.25,
+0
+],
+"value": 1,
+"pitch": -2
+},
+{
+"op": "burst",
+"name": "02_spine",
+"value": 150
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "burst",
+"name": "07_pumps",
+"value": 150
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "burst",
+"name": "19_quarantine",
+"value": 150
+}
+]

@@ -1,0 +1,35 @@
+{
+ "name": "SM_Door_Frame",
+ "tris": 63120,
+ "verts": 33534,
+ "min": [
+  -1.2000000476837158,
+  -0.26100000739097595,
+  -0.05999999865889549
+ ],
+ "max": [
+  1.2000000476837158,
+  0.27900001406669617,
+  2.752500057220459
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintAccent",
+  "SteelDark",
+  "Rubber",
+  "PaintGrey",
+  "PlasticBlack",
+  "SteelRaw",
+  "Stainless",
+  "PaintWhite",
+  "PaintRed",
+  "Brass",
+  "PlasticGrey",
+  "Screen",
+  "EmisAmber",
+  "Lens",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 4
+}

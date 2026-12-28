@@ -1,0 +1,22 @@
+{
+ "name": "SM_Shell_Floor250x446",
+ "tris": 15596,
+ "verts": 8076,
+ "min": [
+  -1.25,
+  -2.2300000190734863,
+  -0.23000000417232513
+ ],
+ "max": [
+  1.25,
+  2.2300000190734863,
+  0.008999999612569809
+ ],
+ "slots": [
+  "FloorPlate",
+  "SteelDark",
+  "PaintDark"
+ ],
+ "nanite": true,
+ "collision": 1
+}

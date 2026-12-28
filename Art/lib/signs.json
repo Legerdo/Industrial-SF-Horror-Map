@@ -1,0 +1,1025 @@
+{
+"size": 4096,
+"signs": [
+{
+"id": "CREW_LOCK",
+"kind": "loc",
+"text": "CREW LOCK",
+"sub": "승무원 로크",
+"zone": "A",
+"rect": [
+0,
+0,
+1024,
+256
+]
+},
+{
+"id": "SPINE",
+"kind": "loc",
+"text": "SPINE CORRIDOR",
+"sub": "중앙 통로",
+"zone": "B",
+"rect": [
+1024,
+0,
+1024,
+256
+]
+},
+{
+"id": "PUMP",
+"kind": "loc",
+"text": "PUMP GALLERY",
+"sub": "펌프 갤러리",
+"zone": "C",
+"rect": [
+2048,
+0,
+1024,
+256
+]
+},
+{
+"id": "HALL",
+"kind": "loc",
+"text": "SEPARATION HALL",
+"sub": "분리 홀",
+"zone": "D",
+"rect": [
+3072,
+0,
+1024,
+256
+]
+},
+{
+"id": "CONTROL",
+"kind": "loc",
+"text": "CONTROL ROOM",
+"sub": "제어실",
+"zone": "E",
+"rect": [
+0,
+256,
+1024,
+256
+]
+},
+{
+"id": "LAB",
+"kind": "loc",
+"text": "ASSAY LAB",
+"sub": "분석실",
+"zone": "F",
+"rect": [
+1024,
+256,
+1024,
+256
+]
+},
+{
+"id": "TO_PUMP",
+"kind": "right",
+"text": "PUMP GALLERY",
+"sub": "펌프 갤러리",
+"zone": "C",
+"rect": [
+2048,
+256,
+1024,
+256
+]
+},
+{
+"id": "TO_HALL",
+"kind": "left",
+"text": "SEPARATION HALL",
+"sub": "분리 홀",
+"zone": "D",
+"rect": [
+3072,
+256,
+1024,
+256
+]
+},
+{
+"id": "TO_CONTROL",
+"kind": "up",
+"text": "CONTROL ROOM",
+"sub": "제어실",
+"zone": "E",
+"rect": [
+0,
+512,
+1024,
+256
+]
+},
+{
+"id": "TO_LAB",
+"kind": "left",
+"text": "ASSAY LAB",
+"sub": "분석실",
+"zone": "F",
+"rect": [
+1024,
+512,
+1024,
+256
+]
+},
+{
+"id": "TO_LOCK",
+"kind": "left",
+"text": "CREW LOCK",
+"sub": "승무원 로크",
+"zone": "A",
+"rect": [
+2048,
+512,
+1024,
+256
+]
+},
+{
+"id": "EXIT",
+"kind": "exit",
+"text": "EXIT",
+"sub": "비상구",
+"zone": "",
+"rect": [
+3072,
+512,
+1024,
+256
+]
+},
+{
+"id": "P101",
+"kind": "tag",
+"text": "P-101",
+"sub": "BRINE BOOSTER",
+"zone": "",
+"rect": [
+0,
+768,
+1024,
+256
+]
+},
+{
+"id": "P102",
+"kind": "tag",
+"text": "P-102",
+"sub": "BRINE BOOSTER",
+"zone": "",
+"rect": [
+1024,
+768,
+1024,
+256
+]
+},
+{
+"id": "P103",
+"kind": "tag",
+"text": "P-103",
+"sub": "BRINE BOOSTER",
+"zone": "",
+"rect": [
+2048,
+768,
+1024,
+256
+]
+},
+{
+"id": "E201",
+"kind": "tag",
+"text": "E-201",
+"sub": "HEAT EXCHANGER",
+"zone": "",
+"rect": [
+3072,
+768,
+1024,
+256
+]
+},
+{
+"id": "C01",
+"kind": "tag",
+"text": "C-01",
+"sub": "SEPARATION COLUMN",
+"zone": "",
+"rect": [
+0,
+1024,
+1024,
+256
+]
+},
+{
+"id": "MB1",
+"kind": "tag",
+"text": "MB-1",
+"sub": "MAIN BUS 690 V",
+"zone": "",
+"rect": [
+1024,
+1024,
+1024,
+256
+]
+},
+{
+"id": "V12",
+"kind": "tag",
+"text": "V-12",
+"sub": "STEAM ISOLATION",
+"zone": "",
+"rect": [
+2048,
+1024,
+1024,
+256
+]
+},
+{
+"id": "T07",
+"kind": "tag",
+"text": "T-07",
+"sub": "CULTURE TANK",
+"zone": "",
+"rect": [
+3072,
+1024,
+1024,
+256
+]
+},
+{
+"id": "NO_ENTRY",
+"kind": "red",
+"text": "NO ENTRY",
+"sub": "출입 금지",
+"zone": "",
+"rect": [
+0,
+1280,
+1024,
+256
+]
+},
+{
+"id": "HOT",
+"kind": "warn",
+"text": "HOT SURFACE",
+"sub": "고온 주의",
+"zone": "",
+"rect": [
+1024,
+1280,
+1024,
+256
+]
+},
+{
+"id": "HV",
+"kind": "warn",
+"text": "HIGH VOLTAGE",
+"sub": "고전압 위험",
+"zone": "",
+"rect": [
+2048,
+1280,
+1024,
+256
+]
+},
+{
+"id": "KEEP_CLEAR",
+"kind": "warn",
+"text": "KEEP CLEAR",
+"sub": "적치 금지",
+"zone": "",
+"rect": [
+3072,
+1280,
+1024,
+256
+]
+},
+{
+"id": "CORROSIVE",
+"kind": "warn",
+"text": "CORROSIVE",
+"sub": "부식성 물질",
+"zone": "",
+"rect": [
+0,
+1536,
+1024,
+256
+]
+},
+{
+"id": "ROTATING",
+"kind": "warn",
+"text": "ROTATING PARTS",
+"sub": "회전체 주의",
+"zone": "",
+"rect": [
+1024,
+1536,
+1024,
+256
+]
+},
+{
+"id": "PRESSURE",
+"kind": "warn",
+"text": "HIGH PRESSURE",
+"sub": "고압 주의",
+"zone": "",
+"rect": [
+2048,
+1536,
+1024,
+256
+]
+},
+{
+"id": "MAXLOAD",
+"kind": "warn",
+"text": "MAX LOAD 2 500 kg",
+"sub": "최대 하중",
+"zone": "",
+"rect": [
+3072,
+1536,
+1024,
+256
+]
+},
+{
+"id": "w_electric",
+"kind": "icon",
+"rect": [
+0,
+1792,
+512,
+512
+]
+},
+{
+"id": "w_hot",
+"kind": "icon",
+"rect": [
+512,
+1792,
+512,
+512
+]
+},
+{
+"id": "w_corrosive",
+"kind": "icon",
+"rect": [
+1024,
+1792,
+512,
+512
+]
+},
+{
+"id": "w_pressure",
+"kind": "icon",
+"rect": [
+1536,
+1792,
+512,
+512
+]
+},
+{
+"id": "w_rotating",
+"kind": "icon",
+"rect": [
+2048,
+1792,
+512,
+512
+]
+},
+{
+"id": "w_slip",
+"kind": "icon",
+"rect": [
+2560,
+1792,
+512,
+512
+]
+},
+{
+"id": "w_general",
+"kind": "icon",
+"rect": [
+3072,
+1792,
+512,
+512
+]
+},
+{
+"id": "w_cold",
+"kind": "icon",
+"rect": [
+3584,
+1792,
+512,
+512
+]
+},
+{
+"id": "m_helmet",
+"kind": "icon",
+"rect": [
+0,
+2304,
+512,
+512
+]
+},
+{
+"id": "m_ear",
+"kind": "icon",
+"rect": [
+512,
+2304,
+512,
+512
+]
+},
+{
+"id": "m_goggles",
+"kind": "icon",
+"rect": [
+1024,
+2304,
+512,
+512
+]
+},
+{
+"id": "m_gloves",
+"kind": "icon",
+"rect": [
+1536,
+2304,
+512,
+512
+]
+},
+{
+"id": "f_extinguisher",
+"kind": "icon",
+"rect": [
+2048,
+2304,
+512,
+512
+]
+},
+{
+"id": "g_firstaid",
+"kind": "icon",
+"rect": [
+2560,
+2304,
+512,
+512
+]
+},
+{
+"id": "g_eyewash",
+"kind": "icon",
+"rect": [
+3072,
+2304,
+512,
+512
+]
+},
+{
+"id": "p_noentry",
+"kind": "icon",
+"rect": [
+3584,
+2304,
+512,
+512
+]
+},
+{
+"id": "poster_descale",
+"kind": "sheet",
+"rect": [
+0,
+2816,
+512,
+724
+]
+},
+{
+"id": "poster_evac",
+"kind": "sheet",
+"rect": [
+512,
+2816,
+512,
+724
+]
+},
+{
+"id": "poster_shift",
+"kind": "sheet",
+"rect": [
+1024,
+2816,
+512,
+724
+]
+},
+{
+"id": "poster_lockout",
+"kind": "sheet",
+"rect": [
+1536,
+2816,
+512,
+724
+]
+},
+{
+"id": "tag_maint",
+"kind": "sheet",
+"rect": [
+2048,
+2816,
+512,
+724
+]
+},
+{
+"id": "tag_danger",
+"kind": "sheet",
+"rect": [
+2560,
+2816,
+512,
+724
+]
+},
+{
+"id": "sheet_log",
+"kind": "sheet",
+"rect": [
+3072,
+2816,
+512,
+724
+]
+},
+{
+"id": "poster_valve",
+"kind": "sheet",
+"rect": [
+3584,
+2816,
+512,
+724
+]
+},
+{
+"id": "T05",
+"kind": "tag",
+"text": "T-05",
+"sub": "CULTURE TANK",
+"zone": "",
+"rect": [
+0,
+3540,
+1024,
+256
+]
+},
+{
+"id": "T06",
+"kind": "tag",
+"text": "T-06",
+"sub": "CULTURE TANK",
+"zone": "",
+"rect": [
+0,
+3796,
+1024,
+256
+]
+},
+{
+"id": "CORES",
+"kind": "rack",
+"text": "CORE STORE",
+"sub": "시추 코어 보관 · 4 °C 이하 유지",
+"zone": "F",
+"rect": [
+1024,
+3540,
+1024,
+256
+]
+},
+{
+"id": "CYL_N2",
+"kind": "cyl",
+"text": "NITROGEN",
+"sub": "N2  200 bar  UN 1066",
+"zone": "GREEN",
+"rect": [
+1024,
+3796,
+512,
+256
+]
+},
+{
+"id": "CYL_HE",
+"kind": "cyl",
+"text": "HELIUM",
+"sub": "He  200 bar  UN 1046",
+"zone": "AMBER",
+"rect": [
+1536,
+3796,
+512,
+256
+]
+},
+{
+"id": "form_assay",
+"kind": "form",
+"text": "ASSAY REPORT",
+"sub": "성분 분석 보고",
+"zone": "",
+"rect": [
+2048,
+3540,
+362,
+512
+]
+},
+{
+"id": "form_check",
+"kind": "form",
+"text": "ROUND CHECK",
+"sub": "순회 점검표",
+"zone": "",
+"rect": [
+2410,
+3540,
+362,
+512
+]
+},
+{
+"id": "L_BRINE",
+"kind": "lbl",
+"text": "BRINE  C-01",
+"sub": "염수 원액",
+"zone": "BLUE",
+"rect": [
+2772,
+3540,
+256,
+144
+]
+},
+{
+"id": "L_ACID",
+"kind": "lbl",
+"text": "HCl  5 %",
+"sub": "염산 · 부식성",
+"zone": "RED",
+"rect": [
+3028,
+3540,
+256,
+144
+]
+},
+{
+"id": "L_ETOH",
+"kind": "lbl",
+"text": "ETHANOL  70 %",
+"sub": "소독용 · 인화성",
+"zone": "AMBER",
+"rect": [
+3284,
+3540,
+256,
+144
+]
+},
+{
+"id": "L_BUFFER",
+"kind": "lbl",
+"text": "BUFFER  pH 7.4",
+"sub": "완충 용액",
+"zone": "GREEN",
+"rect": [
+3540,
+3540,
+256,
+144
+]
+},
+{
+"id": "L_GROWTH",
+"kind": "lbl",
+"text": "S-0419",
+"sub": "C-01 내부 · 개봉 금지",
+"zone": "RED",
+"rect": [
+3796,
+3540,
+256,
+144
+]
+},
+{
+"id": "X_FILTER",
+"kind": "lbl",
+"text": "FILTER 0.2 um",
+"sub": "멸균 필터 50 EA",
+"zone": "BLUE",
+"rect": [
+2772,
+3684,
+256,
+144
+]
+},
+{
+"id": "X_GLOVES",
+"kind": "lbl",
+"text": "GLOVES  L",
+"sub": "니트릴 장갑 100 EA",
+"zone": "GREEN",
+"rect": [
+3028,
+3684,
+256,
+144
+]
+},
+{
+"id": "X_SLIDES",
+"kind": "lbl",
+"text": "SLIDES",
+"sub": "S-0400 ... 0420",
+"zone": "CHAR",
+"rect": [
+3284,
+3684,
+256,
+144
+]
+},
+{
+"id": "X_DP",
+"kind": "lbl",
+"text": "ROOM  dP",
+"sub": "실내 차압  -15 Pa",
+"zone": "CHAR",
+"rect": [
+3540,
+3684,
+256,
+144
+]
+},
+{
+"id": "X_WASTE",
+"kind": "lbl",
+"text": "BIO WASTE",
+"sub": "감염성 폐기물",
+"zone": "AMBER",
+"rect": [
+3796,
+3684,
+256,
+144
+]
+},
+{
+"id": "K1",
+"kind": "strip",
+"text": "S-0412",
+"sub": "C-01  1.20 m",
+"zone": "",
+"rect": [
+2772,
+3828,
+256,
+72
+]
+},
+{
+"id": "K2",
+"kind": "strip",
+"text": "S-0415",
+"sub": "C-01  2.40 m",
+"zone": "",
+"rect": [
+3028,
+3828,
+256,
+72
+]
+},
+{
+"id": "K3",
+"kind": "strip",
+"text": "S-0417",
+"sub": "E-201  0.35 m",
+"zone": "",
+"rect": [
+3284,
+3828,
+256,
+72
+]
+},
+{
+"id": "K4",
+"kind": "strip",
+"text": "S-0418",
+"sub": "PUMP WALL",
+"zone": "",
+"rect": [
+3540,
+3828,
+256,
+72
+]
+},
+{
+"id": "K5",
+"kind": "strip",
+"text": "S-0419",
+"sub": "C-01  INSIDE",
+"zone": "",
+"rect": [
+3796,
+3828,
+256,
+72
+]
+},
+{
+"id": "D1",
+"kind": "strip",
+"text": "PIPETTES",
+"sub": "피펫",
+"zone": "",
+"rect": [
+2772,
+3900,
+256,
+72
+]
+},
+{
+"id": "D2",
+"kind": "strip",
+"text": "TUBES 15 ml",
+"sub": "원심관",
+"zone": "",
+"rect": [
+3028,
+3900,
+256,
+72
+]
+},
+{
+"id": "D3",
+"kind": "strip",
+"text": "SEALS",
+"sub": "오링 · 패킹",
+"zone": "",
+"rect": [
+3284,
+3900,
+256,
+72
+]
+},
+{
+"id": "D4",
+"kind": "strip",
+"text": "RECORDS",
+"sub": "기록지",
+"zone": "",
+"rect": [
+3540,
+3900,
+256,
+72
+]
+},
+{
+"id": "D5",
+"kind": "strip",
+"text": "TOOLS",
+"sub": "공구",
+"zone": "",
+"rect": [
+3796,
+3900,
+256,
+72
+]
+},
+{
+"id": "D6",
+"kind": "strip",
+"text": "LINE 200",
+"sub": "2 0 0",
+"zone": "",
+"rect": [
+2772,
+3972,
+256,
+72
+]
+},
+{
+"id": "D7",
+"kind": "strip",
+"text": "SHELF A",
+"sub": "시료 선반",
+"zone": "",
+"rect": [
+3028,
+3972,
+256,
+72
+]
+},
+{
+"id": "D8",
+"kind": "strip",
+"text": "VALVES",
+"sub": "밸브 부품",
+"zone": "",
+"rect": [
+3284,
+3972,
+256,
+72
+]
+},
+{
+"id": "D9",
+"kind": "strip",
+"text": "SWABS",
+"sub": "면봉 · 거즈",
+"zone": "",
+"rect": [
+3540,
+3972,
+256,
+72
+]
+},
+{
+"id": "D10",
+"kind": "strip",
+"text": "SPARE",
+"sub": "예비",
+"zone": "",
+"rect": [
+3796,
+3972,
+256,
+72
+]
+}
+]
+}

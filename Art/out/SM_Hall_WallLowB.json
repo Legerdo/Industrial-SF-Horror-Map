@@ -1,0 +1,30 @@
+{
+ "name": "SM_Hall_WallLowB",
+ "tris": 69638,
+ "verts": 36026,
+ "min": [
+  -2.505000114440918,
+  -0.18000000715255737,
+  -0.004999999888241291
+ ],
+ "max": [
+  2.505000114440918,
+  0.5,
+  4.0
+ ],
+ "slots": [
+  "PaintDark",
+  "Concrete",
+  "SteelGalv",
+  "SteelDark",
+  "PlasticGrey",
+  "Rust",
+  "Rubber",
+  "Brass",
+  "PaintRed",
+  "SteelRaw",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 3
+}

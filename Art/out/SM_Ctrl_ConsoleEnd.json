@@ -1,0 +1,38 @@
+{
+ "name": "SM_Ctrl_ConsoleEnd",
+ "tris": 45013,
+ "verts": 24544,
+ "min": [
+  -0.5995000004768372,
+  -0.4970000088214874,
+  -0.0024999999441206455
+ ],
+ "max": [
+  0.5995000004768372,
+  0.4973999857902527,
+  1.2872999906539917
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintGrey",
+  "SteelDark",
+  "PlasticGrey",
+  "Rubber",
+  "SteelRaw",
+  "PlasticBlack",
+  "SteelGalv",
+  "Paper",
+  "Brass",
+  "PaintGreen",
+  "PaintRed",
+  "PaintBlue",
+  "EmisAmber",
+  "PaintAccent",
+  "EmisGreen",
+  "EmisRed"
+ ],
+ "nanite": true,
+ "collision": 4,
+ "pivot": "floor centre",
+ "desk_z": 0.748
+}

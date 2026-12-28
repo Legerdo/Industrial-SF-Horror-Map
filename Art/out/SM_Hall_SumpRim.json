@@ -1,0 +1,28 @@
+{
+ "name": "SM_Hall_SumpRim",
+ "tris": 116354,
+ "verts": 61222,
+ "min": [
+  -5.39870023727417,
+  -5.402500152587891,
+  -1.100000023841858
+ ],
+ "max": [
+  5.39870023727417,
+  5.400000095367432,
+  0.8361999988555908
+ ],
+ "slots": [
+  "Concrete",
+  "SteelDark",
+  "PaintDark",
+  "PaintAccent",
+  "Stainless",
+  "SteelGalv",
+  "Rubber",
+  "PlasticBlack",
+  "PaintWhite"
+ ],
+ "nanite": true,
+ "collision": 23
+}

@@ -1,0 +1,27 @@
+{
+ "name": "SM_Prop_Handset",
+ "tris": 12260,
+ "verts": 6501,
+ "min": [
+  -0.15780000388622284,
+  -0.10999999940395355,
+  -0.0024999999441206455
+ ],
+ "max": [
+  0.1500999927520752,
+  0.16760000586509705,
+  0.15160000324249268
+ ],
+ "slots": [
+  "PlasticGrey",
+  "Rubber",
+  "PlasticBlack",
+  "Lens",
+  "Paper",
+  "EmisRed",
+  "SteelRaw"
+ ],
+ "nanite": true,
+ "collision": 1,
+ "note": "cradle-type desk phone, cord loose to +X/+Y"
+}

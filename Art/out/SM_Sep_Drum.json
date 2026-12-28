@@ -1,0 +1,37 @@
+{
+ "name": "SM_Sep_Drum",
+ "tris": 159726,
+ "verts": 90342,
+ "min": [
+  -2.619999885559082,
+  -2.619999885559082,
+  4.198500156402588
+ ],
+ "max": [
+  2.619999885559082,
+  2.619999885559082,
+  9.001199722290039
+ ],
+ "slots": [
+  "PaintGrey",
+  "Rubber",
+  "SteelDark",
+  "PaintDark",
+  "Stainless",
+  "EmisWarm",
+  "SteelRaw",
+  "PaintAccent",
+  "Sign",
+  "PaintBlue",
+  "SteelGalv",
+  "Brass",
+  "PlasticBlack",
+  "PaintWhite",
+  "PaintRed",
+  "EmisAmber",
+  "EmisGreen",
+  "Lens"
+ ],
+ "nanite": true,
+ "collision": 12
+}

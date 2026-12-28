@@ -1,0 +1,31 @@
+{
+ "name": "SM_Hall_Gantry",
+ "tris": 246589,
+ "verts": 128159,
+ "min": [
+  -12.026800155639648,
+  -2.0399999618530273,
+  -5.025899887084961
+ ],
+ "max": [
+  12.026800155639648,
+  2.0399999618530273,
+  2.081899881362915
+ ],
+ "slots": [
+  "PaintAccent",
+  "SteelRaw",
+  "PaintDark",
+  "SteelDark",
+  "Rubber",
+  "PaintGreen",
+  "PaintBlue",
+  "Sign",
+  "SteelGalv",
+  "PaintGrey",
+  "PlasticBlack",
+  "Lens"
+ ],
+ "nanite": true,
+ "collision": 6
+}

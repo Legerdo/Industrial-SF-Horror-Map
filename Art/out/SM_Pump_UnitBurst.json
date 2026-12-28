@@ -1,0 +1,39 @@
+{
+ "name": "SM_Pump_UnitBurst",
+ "tris": 246637,
+ "verts": 129976,
+ "min": [
+  -1.2000000476837158,
+  -0.5153999924659729,
+  0.0
+ ],
+ "max": [
+  1.2000000476837158,
+  0.5,
+  1.466599941253662
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "PaintAccent",
+  "Stainless",
+  "SteelGalv",
+  "PaintGreen",
+  "SteelRaw",
+  "Rubber",
+  "Brass",
+  "PlasticBlack",
+  "Lens",
+  "Sign",
+  "PaintBlue",
+  "Copper",
+  "Growth",
+  "PaintGrey",
+  "PaintWhite",
+  "PaintRed",
+  "EmisAmber"
+ ],
+ "nanite": true,
+ "collision": 7
+}

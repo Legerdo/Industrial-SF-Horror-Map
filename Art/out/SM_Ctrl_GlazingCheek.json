@@ -1,0 +1,24 @@
+{
+ "name": "SM_Ctrl_GlazingCheek",
+ "tris": 6096,
+ "verts": 3322,
+ "min": [
+  -0.0142000000923872,
+  -0.30000001192092896,
+  0.0
+ ],
+ "max": [
+  0.07419999688863754,
+  0.5,
+  3.5
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintGrey",
+  "SteelDark"
+ ],
+ "nanite": true,
+ "collision": 2,
+ "pivot": "bottom, inner face x = 0, same y/z frame as SM_Ctrl_Glazing",
+ "note": "extra asset; use at x = +1.25 of the last module, or at x = -1.31 of the first"
+}

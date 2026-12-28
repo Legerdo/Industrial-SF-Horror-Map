@@ -1,0 +1,32 @@
+{
+ "name": "SM_Shell_LabStairN",
+ "tris": 236686,
+ "verts": 120633,
+ "min": [
+  -5.825500011444092,
+  -0.28360000252723694,
+  -0.0005000000237487257
+ ],
+ "max": [
+  5.825500011444092,
+  0.16300000250339508,
+  7.500500202178955
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "Rubber",
+  "PaintGrey",
+  "Copper",
+  "PaintRed",
+  "PlasticGrey",
+  "PlasticBlack",
+  "Sign",
+  "SteelRaw",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 1
+}

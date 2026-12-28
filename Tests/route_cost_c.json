@@ -1,0 +1,958 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "wait",
+"value": 8
+},
+{
+"op": "place",
+"p": [
+18.5,
+-3.2,
+0
+],
+"value": -62,
+"pitch": -4
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 67"
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "05_vestibule_clas",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "05_vestibule_hit",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmat"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "05_vestibule_hitmat",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmatlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "05_vestibule_hitmatlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "05_vestibule_hitlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleFactor 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleCheckerboard 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hithalf"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "05_vestibule_hithalf",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleFactor 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleCheckerboard 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "11_hall_low_clas",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "11_hall_low_hit",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmat"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "11_hall_low_hitmat",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmatlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "11_hall_low_hitmatlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "11_hall_low_hitlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleFactor 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleCheckerboard 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hithalf"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "11_hall_low_hithalf",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleFactor 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleCheckerboard 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "18_lab_clas",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "18_lab_hit",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmat"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "18_lab_hitmat",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmatlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "18_lab_hitmatlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "18_lab_hitlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleFactor 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleCheckerboard 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hithalf"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "18_lab_hithalf",
+"value": 30
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleFactor 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleCheckerboard 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "19_quarantine_clas",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "19_quarantine_hit",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmat"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "19_quarantine_hitmat",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitmatlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "19_quarantine_hitmatlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.DirectLighting 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 1"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.25"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hitlow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "19_quarantine_hitlow",
+"value": 30
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleFactor 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.Reflections.DownsampleCheckerboard 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hithalf"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "shot",
+"name": "19_quarantine_hithalf",
+"value": 30
+}
+]

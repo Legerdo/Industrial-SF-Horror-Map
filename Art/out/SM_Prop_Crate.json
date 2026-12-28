@@ -1,0 +1,27 @@
+{
+ "name": "SM_Prop_Crate",
+ "tris": 23964,
+ "verts": 12430,
+ "min": [
+  -0.5235000252723694,
+  -0.32350000739097595,
+  0.0
+ ],
+ "max": [
+  0.5235000252723694,
+  0.3095000088214874,
+  0.5065000057220459
+ ],
+ "slots": [
+  "PlasticGrey",
+  "Rubber",
+  "PaintAccent",
+  "PlasticBlack",
+  "SteelGalv",
+  "SteelRaw",
+  "SteelDark",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 1
+}

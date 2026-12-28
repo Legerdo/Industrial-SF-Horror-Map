@@ -1,0 +1,31 @@
+{
+ "name": "SM_Sep_Drive",
+ "tris": 97184,
+ "verts": 51703,
+ "min": [
+  -1.5126999616622925,
+  -1.4844000339508057,
+  13.26990032196045
+ ],
+ "max": [
+  1.4371999502182007,
+  1.402500033378601,
+  17.485000610351562
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "PaintBlue",
+  "Stainless",
+  "Brass",
+  "SteelRaw",
+  "Rubber",
+  "PaintGrey",
+  "Sign",
+  "PlasticBlack",
+  "EmisRed",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 6
+}

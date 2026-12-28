@@ -1,0 +1,28 @@
+{
+ "name": "SM_Prop_FireCabinet",
+ "tris": 30470,
+ "verts": 15737,
+ "min": [
+  -0.375,
+  -0.2770000100135803,
+  -0.4350000023841858
+ ],
+ "max": [
+  0.375,
+  0.0,
+  0.6603999733924866
+ ],
+ "slots": [
+  "PaintRed",
+  "SteelDark",
+  "Rubber",
+  "SteelRaw",
+  "SteelGalv",
+  "PlasticBlack",
+  "Brass",
+  "Sign",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 1
+}

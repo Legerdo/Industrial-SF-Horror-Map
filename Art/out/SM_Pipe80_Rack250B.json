@@ -1,0 +1,31 @@
+{
+ "name": "SM_Pipe80_Rack250B",
+ "tris": 150238,
+ "verts": 80929,
+ "min": [
+  -1.250499963760376,
+  -0.27649998664855957,
+  -0.48500001430511475
+ ],
+ "max": [
+  1.250499963760376,
+  0.0024999999441206455,
+  0.4449999928474426
+ ],
+ "slots": [
+  "SteelGalv",
+  "PaintGreen",
+  "PaintWhite",
+  "SteelDark",
+  "PaintBlue",
+  "PaintRed",
+  "Foil",
+  "Stainless",
+  "SteelRaw",
+  "Rubber",
+  "Brass",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 1
+}

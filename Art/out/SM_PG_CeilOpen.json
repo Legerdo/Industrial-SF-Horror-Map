@@ -1,0 +1,26 @@
+{
+ "name": "SM_PG_CeilOpen",
+ "tris": 59422,
+ "verts": 31522,
+ "min": [
+  -1.252500057220459,
+  -1.6024999618530273,
+  -0.2524999976158142
+ ],
+ "max": [
+  1.252500057220459,
+  1.6024999618530273,
+  0.4000000059604645
+ ],
+ "slots": [
+  "SteelGalv",
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "PaintAccent",
+  "Rubber",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 8
+}

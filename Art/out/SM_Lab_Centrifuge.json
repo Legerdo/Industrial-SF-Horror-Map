@@ -1,0 +1,32 @@
+{
+ "name": "SM_Lab_Centrifuge",
+ "tris": 26180,
+ "verts": 13293,
+ "min": [
+  -0.27000001072883606,
+  -0.328000009059906,
+  -0.0017999999690800905
+ ],
+ "max": [
+  0.2802000045776367,
+  0.3797000050544739,
+  0.7538999915122986
+ ],
+ "slots": [
+  "PaintWhite",
+  "PaintDark",
+  "Stainless",
+  "Rubber",
+  "SteelDark",
+  "SteelRaw",
+  "PlasticBlack",
+  "Lens",
+  "PaintRed",
+  "PaintBlue",
+  "PlasticGrey",
+  "EmisAmber",
+  "PaintGreen"
+ ],
+ "nanite": true,
+ "collision": 2
+}

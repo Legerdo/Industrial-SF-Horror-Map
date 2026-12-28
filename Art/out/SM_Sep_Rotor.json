@@ -1,0 +1,26 @@
+{
+ "name": "SM_Sep_Rotor",
+ "tris": 91048,
+ "verts": 51102,
+ "min": [
+  -1.5444999933242798,
+  -1.545300006866455,
+  4.599999904632568
+ ],
+ "max": [
+  1.5514999628067017,
+  1.5468000173568726,
+  8.800000190734863
+ ],
+ "slots": [
+  "SteelRaw",
+  "SteelDark",
+  "Growth",
+  "PlasticBlack",
+  "SteelGalv",
+  "Brass",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 0
+}

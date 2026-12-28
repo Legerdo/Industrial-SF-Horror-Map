@@ -1,0 +1,20 @@
+{
+ "name": "SM_Shell_Water",
+ "tris": 20144,
+ "verts": 10074,
+ "min": [
+  -4.75,
+  -4.75,
+  -0.05000000074505806
+ ],
+ "max": [
+  4.75,
+  4.75,
+  0.0
+ ],
+ "slots": [
+  "Epoxy"
+ ],
+ "nanite": true,
+ "collision": 0
+}

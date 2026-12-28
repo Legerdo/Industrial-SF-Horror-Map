@@ -1,0 +1,24 @@
+{
+ "name": "SM_Shell_Wall180x750",
+ "tris": 11854,
+ "verts": 6112,
+ "min": [
+  -0.9004999995231628,
+  -0.05000000074505806,
+  -0.0005000000237487257
+ ],
+ "max": [
+  0.9004999995231628,
+  0.16300000250339508,
+  7.500500202178955
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 1
+}

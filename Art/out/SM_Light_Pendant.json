@@ -1,0 +1,28 @@
+{
+ "name": "SM_Light_Pendant",
+ "tris": 20110,
+ "verts": 10645,
+ "min": [
+  -0.304500013589859,
+  -0.3118000030517578,
+  -1.3920999765396118
+ ],
+ "max": [
+  0.304500013589859,
+  0.304500013589859,
+  0.0
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelDark",
+  "SteelRaw",
+  "PaintDark",
+  "PaintGreen",
+  "PaintWhite",
+  "EmisWhite",
+  "Rubber",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 0
+}

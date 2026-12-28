@@ -1,0 +1,32 @@
+{
+ "name": "SM_Sep_ArcPipe",
+ "tris": 36421,
+ "verts": 19978,
+ "min": [
+  2.3965001106262207,
+  -0.5,
+  5.445000171661377
+ ],
+ "max": [
+  12.520000457763672,
+  0.5,
+  11.901200294494629
+ ],
+ "slots": [
+  "SteelGalv",
+  "SteelRaw",
+  "SteelDark",
+  "Rubber",
+  "PaintGreen",
+  "PaintWhite",
+  "Foil",
+  "Brass",
+  "PaintRed",
+  "PaintBlue",
+  "Stainless",
+  "PaintDark",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 4
+}

@@ -1,0 +1,27 @@
+{
+ "name": "SM_PG_Ceil",
+ "tris": 43841,
+ "verts": 23425,
+ "min": [
+  -1.252500057220459,
+  -1.3025000095367432,
+  -0.2554999887943268
+ ],
+ "max": [
+  1.252500057220459,
+  1.3025000095367432,
+  0.18700000643730164
+ ],
+ "slots": [
+  "SteelGalv",
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "Rubber",
+  "PaintRed",
+  "Brass",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 3
+}

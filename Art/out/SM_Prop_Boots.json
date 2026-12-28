@@ -1,0 +1,25 @@
+{
+ "name": "SM_Prop_Boots",
+ "tris": 17949,
+ "verts": 9078,
+ "min": [
+  -0.1890999972820282,
+  -0.1940000057220459,
+  0.0
+ ],
+ "max": [
+  0.17319999635219574,
+  0.16500000655651093,
+  0.30399999022483826
+ ],
+ "slots": [
+  "Rubber",
+  "SteelDark",
+  "Fabric",
+  "PaintDark",
+  "SteelRaw",
+  "PlasticBlack"
+ ],
+ "nanite": true,
+ "collision": 1
+}

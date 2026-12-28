@@ -1,0 +1,352 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "fire",
+"name": "GateOpen"
+},
+{
+"op": "wait",
+"value": 14
+},
+{
+"op": "place",
+"p": [
+-1.6,
+0.5,
+0
+],
+"value": 176,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "p_01_lock",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+1.6,
+0.25,
+0
+],
+"value": 1,
+"pitch": -2
+},
+{
+"op": "shot",
+"name": "p_02_spine",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+10.6,
+-0.4,
+0
+],
+"value": 28,
+"pitch": -2
+},
+{
+"op": "shot",
+"name": "p_03_spine_window",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+15.7,
+0.1,
+0
+],
+"value": -4,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "p_04_collapse",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+18.5,
+-3.2,
+0
+],
+"value": -62,
+"pitch": -4
+},
+{
+"op": "shot",
+"name": "p_05_vestibule",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+17.2,
+-3.36,
+0
+],
+"value": 180,
+"pitch": -18
+},
+{
+"op": "shot",
+"name": "p_06_stairwell",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "p_07_pumps",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+11.6,
+0.6,
+-4
+],
+"value": -6,
+"pitch": -2
+},
+{
+"op": "shot",
+"name": "p_08_steam",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+5.2,
+0.35,
+-4
+],
+"value": 184,
+"pitch": -5
+},
+{
+"op": "shot",
+"name": "p_09_valve",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+18.75,
+3.1,
+-4
+],
+"value": 90,
+"pitch": 14
+},
+{
+"op": "shot",
+"name": "p_10_hall_entry",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "shot",
+"name": "p_11_hall_low",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+9.4,
+15.2,
+0
+],
+"value": -8,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "p_12_hall_bridge",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+24.8,
+14.6,
+0
+],
+"value": 172,
+"pitch": 6
+},
+{
+"op": "shot",
+"name": "p_13_hall_ring",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+28.0,
+19.9,
+4.5
+],
+"value": 208,
+"pitch": -10
+},
+{
+"op": "shot",
+"name": "p_14_hall_overlook",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+38.6,
+21.4,
+4.5
+],
+"value": 222,
+"pitch": -4
+},
+{
+"op": "shot",
+"name": "p_15_control",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+35.0,
+15.4,
+4.5
+],
+"value": 186,
+"pitch": -10
+},
+{
+"op": "shot",
+"name": "p_16_console",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+36.0,
+11.4,
+4.5
+],
+"value": -90,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "p_17_link",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "shot",
+"name": "p_18_lab",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "p_19_quarantine",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+43.2,
+-5.0,
+4.5
+],
+"value": 184,
+"pitch": -16
+},
+{
+"op": "shot",
+"name": "p_20_lab_stair",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+32.0,
+0.1,
+0
+],
+"value": 180,
+"pitch": -2
+},
+{
+"op": "shot",
+"name": "p_21_spine_east",
+"value": 70
+},
+{
+"op": "place",
+"p": [
+26.6,
+-4.7,
+0
+],
+"value": 182,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "p_22_bypass",
+"value": 70
+}
+]

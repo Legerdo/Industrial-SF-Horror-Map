@@ -1,0 +1,38 @@
+{
+ "name": "SM_Lock_OuterHatch",
+ "tris": 238969,
+ "verts": 124527,
+ "min": [
+  -3.002500057220459,
+  -0.35899999737739563,
+  0.0
+ ],
+ "max": [
+  3.002500057220459,
+  0.22499999403953552,
+  3.200000047683716
+ ],
+ "slots": [
+  "PaintDark",
+  "Rubber",
+  "SteelDark",
+  "SteelRaw",
+  "PaintGrey",
+  "PaintAccent",
+  "Stainless",
+  "Brass",
+  "Lens",
+  "Sign",
+  "EmisRed",
+  "SteelGalv",
+  "EmisAmber",
+  "PlasticBlack",
+  "PaintWhite",
+  "PaintRed",
+  "Copper",
+  "PaintGreen",
+  "FloorPlate"
+ ],
+ "nanite": true,
+ "collision": 3
+}

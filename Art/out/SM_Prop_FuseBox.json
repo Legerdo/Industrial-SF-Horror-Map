@@ -1,0 +1,32 @@
+{
+ "name": "SM_Prop_FuseBox",
+ "tris": 11588,
+ "verts": 6092,
+ "min": [
+  -0.21299999952316284,
+  -0.21549999713897705,
+  -0.4729999899864197
+ ],
+ "max": [
+  0.22300000488758087,
+  0.013100000098347664,
+  0.45100000500679016
+ ],
+ "slots": [
+  "PaintGreen",
+  "Rubber",
+  "SteelGalv",
+  "SteelDark",
+  "SteelRaw",
+  "PaintAccent",
+  "PlasticBlack",
+  "PaintRed",
+  "Sign",
+  "EmisGreen",
+  "Lens",
+  "EmisRed",
+  "PaintDark"
+ ],
+ "nanite": true,
+ "collision": 1
+}

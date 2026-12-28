@@ -1,0 +1,29 @@
+{
+ "name": "SM_Prop_Helmet",
+ "tris": 14918,
+ "verts": 7915,
+ "min": [
+  -0.16519999504089355,
+  -0.163100004196167,
+  0.0
+ ],
+ "max": [
+  0.16519999504089355,
+  0.18000000715255737,
+  0.4023999869823456
+ ],
+ "slots": [
+  "PaintWhite",
+  "PlasticBlack",
+  "Glass",
+  "SteelDark",
+  "PaintAccent",
+  "SteelRaw",
+  "PaintDark",
+  "Lens",
+  "Brass",
+  "PaintBlue"
+ ],
+ "nanite": false,
+ "collision": 1
+}

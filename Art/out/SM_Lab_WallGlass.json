@@ -1,0 +1,29 @@
+{
+ "name": "SM_Lab_WallGlass",
+ "tris": 43654,
+ "verts": 22286,
+ "min": [
+  -1.2549999952316284,
+  -0.10499999672174454,
+  -0.0024999999441206455
+ ],
+ "max": [
+  1.2549999952316284,
+  0.26499998569488525,
+  3.7039999961853027
+ ],
+ "slots": [
+  "Epoxy",
+  "Stainless",
+  "PlasticBlack",
+  "PlasticGrey",
+  "SteelRaw",
+  "Rubber",
+  "PaintDark",
+  "PaintWhite",
+  "Fabric",
+  "EmisGreen"
+ ],
+ "nanite": true,
+ "collision": 3
+}

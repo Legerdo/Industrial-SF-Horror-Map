@@ -1,0 +1,28 @@
+{
+ "name": "SM_Prop_Extinguisher",
+ "tris": 10048,
+ "verts": 5166,
+ "min": [
+  -0.10660000145435333,
+  -0.20649999380111694,
+  -0.3125
+ ],
+ "max": [
+  0.1080000028014183,
+  0.0,
+  0.31189998984336853
+ ],
+ "slots": [
+  "PaintRed",
+  "PlasticBlack",
+  "Brass",
+  "SteelRaw",
+  "Paper",
+  "Rubber",
+  "SteelGalv",
+  "SteelDark",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 0
+}

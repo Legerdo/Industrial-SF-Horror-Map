@@ -1,0 +1,37 @@
+{
+ "name": "SM_Hall_WallMidC",
+ "tris": 88448,
+ "verts": 46314,
+ "min": [
+  -2.5053000450134277,
+  -0.30000001192092896,
+  0.0
+ ],
+ "max": [
+  2.5051000118255615,
+  0.5,
+  4.5
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintGreen",
+  "PaintGrey",
+  "PlasticBlack",
+  "SteelDark",
+  "EmisGreen",
+  "EmisAmber",
+  "SteelRaw",
+  "Stainless",
+  "PaintWhite",
+  "PaintRed",
+  "EmisRed",
+  "Sign",
+  "Copper",
+  "PaintAccent",
+  "Rubber",
+  "SteelGalv",
+  "PlasticGrey"
+ ],
+ "nanite": true,
+ "collision": 3
+}

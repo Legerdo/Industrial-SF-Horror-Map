@@ -1,0 +1,27 @@
+{
+ "name": "SM_Pipe200_Valve",
+ "tris": 36973,
+ "verts": 19832,
+ "min": [
+  -0.0,
+  -0.550000011920929,
+  -0.1768999993801117
+ ],
+ "max": [
+  0.6000000238418579,
+  0.21819999814033508,
+  0.1768999993801117
+ ],
+ "slots": [
+  "PaintGrey",
+  "Rubber",
+  "SteelDark",
+  "SteelRaw",
+  "Brass",
+  "Stainless",
+  "PlasticBlack",
+  "PaintRed"
+ ],
+ "nanite": true,
+ "collision": 2
+}

@@ -1,0 +1,26 @@
+{
+ "name": "SM_Hall_Roof",
+ "tris": 295940,
+ "verts": 152768,
+ "min": [
+  -12.5024995803833,
+  -12.5,
+  -0.019200000911951065
+ ],
+ "max": [
+  12.5024995803833,
+  12.5,
+  1.600000023841858
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "PaintAccent",
+  "SteelGalv",
+  "PaintRed",
+  "Rubber",
+  "Brass"
+ ],
+ "nanite": true,
+ "collision": 4
+}

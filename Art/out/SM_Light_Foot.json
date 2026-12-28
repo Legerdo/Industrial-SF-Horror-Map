@@ -1,0 +1,26 @@
+{
+ "name": "SM_Light_Foot",
+ "tris": 5872,
+ "verts": 3085,
+ "min": [
+  -0.26499998569488525,
+  -0.0860000029206276,
+  -0.06400000303983688
+ ],
+ "max": [
+  0.26499998569488525,
+  0.026000000536441803,
+  0.1818999946117401
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelRaw",
+  "SteelDark",
+  "PaintWhite",
+  "EmisWarm",
+  "PlasticBlack",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 0
+}

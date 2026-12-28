@@ -1,0 +1,35 @@
+{
+ "name": "SM_PG_Exchanger",
+ "tris": 213118,
+ "verts": 113202,
+ "min": [
+  -1.4486000537872314,
+  -0.49000000953674316,
+  -0.004999999888241291
+ ],
+ "max": [
+  1.496999979019165,
+  0.41609999537467957,
+  1.6380000114440918
+ ],
+ "slots": [
+  "Rust",
+  "SteelDark",
+  "PaintGreen",
+  "Rubber",
+  "SteelRaw",
+  "PaintAccent",
+  "SteelGalv",
+  "Foil",
+  "Stainless",
+  "Fabric",
+  "PaintRed",
+  "PaintWhite",
+  "PlasticBlack",
+  "Brass",
+  "Concrete",
+  "Sign"
+ ],
+ "nanite": true,
+ "collision": 4
+}

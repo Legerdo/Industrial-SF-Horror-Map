@@ -1,0 +1,1100 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "console",
+"name": "bw.LampHold 1"
+},
+{
+"op": "console",
+"name": "r.FilmGrain 0"
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "wait",
+"value": 8
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "r.ScreenPercentage 67"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "base"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "shadow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 8"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "gather"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "glass"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+11.4,
+6.0,
+-4
+],
+"value": 52,
+"pitch": 10
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "base"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "shadow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 8"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "gather"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "glass"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+28.0,
+19.9,
+4.5
+],
+"value": 208,
+"pitch": -10
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "base"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "shadow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 8"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "gather"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "glass"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+33.2,
+5.6,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "base"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "shadow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 8"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "gather"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "glass"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "place",
+"p": [
+40.6,
+-2.2,
+4.5
+],
+"value": 58,
+"pitch": -3
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 0"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 0"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "base"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.RayTracing.Nanite.Mode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "clas"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 2"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "hit"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.HardwareRayTracing.LightingMode 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "shadow"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.MegaLights.DownsampleMode 2"
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 8"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "gather"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+},
+{
+"op": "console",
+"name": "r.Lumen.ScreenProbeGather.DownsampleFactor 16"
+},
+{
+"op": "console",
+"name": "r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SpecularOnly 0"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.SoftShadows 1"
+},
+{
+"op": "console",
+"name": "r.MegaLights.FrontLayerTranslucency.TexturedRectLights 1"
+},
+{
+"op": "zone",
+"name": "settle"
+},
+{
+"op": "wait",
+"value": 0.8
+},
+{
+"op": "zone",
+"name": "glass"
+},
+{
+"op": "perf",
+"flag": true
+},
+{
+"op": "wait",
+"value": 0.9
+},
+{
+"op": "perf",
+"flag": false
+}
+]

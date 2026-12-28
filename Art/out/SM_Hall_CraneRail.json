@@ -1,0 +1,24 @@
+{
+ "name": "SM_Hall_CraneRail",
+ "tris": 10944,
+ "verts": 5940,
+ "min": [
+  -2.5,
+  -0.11999999731779099,
+  0.0
+ ],
+ "max": [
+  2.5,
+  0.1809999942779541,
+  0.4699999988079071
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelRaw",
+  "SteelDark",
+  "Copper",
+  "PlasticGrey"
+ ],
+ "nanite": true,
+ "collision": 1
+}

@@ -1,0 +1,27 @@
+{
+ "name": "SM_Ctrl_Chair",
+ "tris": 40986,
+ "verts": 20774,
+ "min": [
+  -0.33329999446868896,
+  -0.25609999895095825,
+  0.0
+ ],
+ "max": [
+  0.3257000148296356,
+  0.3569999933242798,
+  1.0047999620437622
+ ],
+ "slots": [
+  "SteelRaw",
+  "PlasticBlack",
+  "PaintDark",
+  "SteelDark",
+  "Fabric",
+  "Rubber"
+ ],
+ "nanite": true,
+ "collision": 2,
+ "pivot": "floor centre",
+ "note": "sitter faces -Y"
+}

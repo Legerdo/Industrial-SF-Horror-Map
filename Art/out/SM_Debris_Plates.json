@@ -1,0 +1,24 @@
+{
+ "name": "SM_Debris_Plates",
+ "tris": 21364,
+ "verts": 10786,
+ "min": [
+  -0.7975999712944031,
+  -0.5889999866485596,
+  -0.0
+ ],
+ "max": [
+  0.7978000044822693,
+  0.5795000195503235,
+  0.21850000321865082
+ ],
+ "slots": [
+  "PaintGrey",
+  "SteelDark",
+  "PaintDark",
+  "SteelGalv",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 0
+}

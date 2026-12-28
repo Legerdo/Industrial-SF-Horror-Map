@@ -1,0 +1,38 @@
+{
+ "name": "SM_Pump_Unit",
+ "tris": 200650,
+ "verts": 106746,
+ "min": [
+  -1.2000000476837158,
+  -0.5005999803543091,
+  0.0
+ ],
+ "max": [
+  1.2000000476837158,
+  0.5,
+  1.4500000476837158
+ ],
+ "slots": [
+  "Concrete",
+  "PaintDark",
+  "SteelDark",
+  "PaintAccent",
+  "Stainless",
+  "SteelGalv",
+  "PaintGreen",
+  "SteelRaw",
+  "Rubber",
+  "Brass",
+  "PlasticBlack",
+  "Lens",
+  "Sign",
+  "PaintBlue",
+  "Copper",
+  "PaintGrey",
+  "PaintWhite",
+  "PaintRed",
+  "EmisAmber"
+ ],
+ "nanite": true,
+ "collision": 7
+}

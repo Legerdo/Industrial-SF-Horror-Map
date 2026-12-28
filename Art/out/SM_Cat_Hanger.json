@@ -1,0 +1,24 @@
+{
+ "name": "SM_Cat_Hanger",
+ "tris": 15982,
+ "verts": 8166,
+ "min": [
+  -0.08749999850988388,
+  -0.10999999940395355,
+  -0.22499999403953552
+ ],
+ "max": [
+  0.08749999850988388,
+  0.10000000149011612,
+  4.320000171661377
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelRaw",
+  "SteelGalv",
+  "PaintAccent"
+ ],
+ "nanite": true,
+ "collision": 0
+}

@@ -1,0 +1,24 @@
+{
+ "name": "SM_Cable_Floor",
+ "tris": 15544,
+ "verts": 7842,
+ "min": [
+  -1.500100016593933,
+  -0.36970001459121704,
+  -0.0017999999690800905
+ ],
+ "max": [
+  1.5003999471664429,
+  0.32499998807907104,
+  0.054999999701976776
+ ],
+ "slots": [
+  "Rubber",
+  "PaintAccent",
+  "SteelGalv",
+  "SteelDark",
+  "PlasticGrey"
+ ],
+ "nanite": true,
+ "collision": 0
+}

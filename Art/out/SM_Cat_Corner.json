@@ -1,0 +1,24 @@
+{
+ "name": "SM_Cat_Corner",
+ "tris": 34536,
+ "verts": 18996,
+ "min": [
+  -0.9024999737739563,
+  -0.902999997138977,
+  -0.1842000037431717
+ ],
+ "max": [
+  0.9024999737739563,
+  0.9024999737739563,
+  0.1370999962091446
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "SteelGalv",
+  "Rubber",
+  "PaintGrey"
+ ],
+ "nanite": true,
+ "collision": 1
+}

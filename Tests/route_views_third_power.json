@@ -1,0 +1,102 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "fire",
+"name": "SteamOff"
+},
+{
+"op": "fire",
+"name": "MainPower"
+},
+{
+"op": "fire",
+"name": "GateOpen"
+},
+{
+"op": "wait",
+"value": 14
+},
+{
+"op": "view",
+"flag": true
+},
+{
+"op": "place",
+"p": [
+24.8,
+14.6,
+0
+],
+"value": 172,
+"pitch": 6
+},
+{
+"op": "shot",
+"name": "p_t_13_hall_ring",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+},
+{
+"op": "place",
+"p": [
+35.0,
+15.4,
+4.5
+],
+"value": 186,
+"pitch": -10
+},
+{
+"op": "shot",
+"name": "p_t_16_console",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+},
+{
+"op": "place",
+"p": [
+33.98801075360672,
+4.9843385246743415,
+4.5
+],
+"value": -38,
+"pitch": -5
+},
+{
+"op": "shot",
+"name": "p_t_18_lab",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+},
+{
+"op": "place",
+"p": [
+31.0,
+0.10000000000000013,
+0
+],
+"value": 180,
+"pitch": -2
+},
+{
+"op": "shot",
+"name": "p_t_21_spine_east",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+}
+]

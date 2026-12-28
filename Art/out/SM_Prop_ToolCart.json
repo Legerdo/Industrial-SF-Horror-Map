@@ -1,0 +1,34 @@
+{
+ "name": "SM_Prop_ToolCart",
+ "tris": 49707,
+ "verts": 26248,
+ "min": [
+  -0.36500000953674316,
+  -0.5317999720573425,
+  0.0005000000237487257
+ ],
+ "max": [
+  0.4514999985694885,
+  0.23999999463558197,
+  1.0947999954223633
+ ],
+ "slots": [
+  "PaintDark",
+  "PaintAccent",
+  "SteelDark",
+  "SteelGalv",
+  "SteelRaw",
+  "Rubber",
+  "PlasticBlack",
+  "Paper",
+  "Sign",
+  "PlasticGrey",
+  "PaintRed",
+  "Fabric",
+  "PaintBlue",
+  "PaintWhite",
+  "Lens"
+ ],
+ "nanite": true,
+ "collision": 2
+}

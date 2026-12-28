@@ -1,0 +1,105 @@
+[
+{
+"op": "hud",
+"flag": false
+},
+{
+"op": "view",
+"flag": true
+},
+{
+"op": "place",
+"p": [
+1.6,
+0.25,
+0
+],
+"value": 1,
+"pitch": -2
+},
+{
+"op": "shot",
+"name": "t_02_spine",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+},
+{
+"op": "place",
+"p": [
+18.5,
+-3.2,
+0
+],
+"value": -62,
+"pitch": -4
+},
+{
+"op": "shot",
+"name": "t_05_vestibule",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+},
+{
+"op": "place",
+"p": [
+10.4,
+0.75,
+-4
+],
+"value": -14,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "t_07_pumps",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+},
+{
+"op": "place",
+"p": [
+9.4,
+15.2,
+0
+],
+"value": -8,
+"pitch": -3
+},
+{
+"op": "shot",
+"name": "t_12_hall_bridge",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+},
+{
+"op": "place",
+"p": [
+35.0,
+15.4,
+4.5
+],
+"value": 186,
+"pitch": -10
+},
+{
+"op": "shot",
+"name": "t_16_console",
+"value": 70
+},
+{
+"op": "body",
+"value": 90
+}
+]

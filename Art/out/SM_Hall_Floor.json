@@ -1,0 +1,25 @@
+{
+ "name": "SM_Hall_Floor",
+ "tris": 21359,
+ "verts": 11446,
+ "min": [
+  -2.502500057220459,
+  -2.5,
+  -0.46000000834465027
+ ],
+ "max": [
+  2.502500057220459,
+  2.5,
+  0.0017000000225380063
+ ],
+ "slots": [
+  "Concrete",
+  "Rubber",
+  "SteelDark",
+  "FloorPlate",
+  "PlasticBlack",
+  "SteelGalv"
+ ],
+ "nanite": true,
+ "collision": 1
+}

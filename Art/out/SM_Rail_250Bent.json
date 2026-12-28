@@ -1,0 +1,25 @@
+{
+ "name": "SM_Rail_250Bent",
+ "tris": 26152,
+ "verts": 13290,
+ "min": [
+  -1.2509000301361084,
+  -0.041999999433755875,
+  -0.004999999888241291
+ ],
+ "max": [
+  1.251099944114685,
+  0.9517999887466431,
+  1.1102999448776245
+ ],
+ "slots": [
+  "PaintDark",
+  "SteelDark",
+  "PaintAccent",
+  "PlasticBlack",
+  "SteelRaw",
+  "Rust"
+ ],
+ "nanite": true,
+ "collision": 3
+}
