@@ -74,6 +74,10 @@ The restore script checks the engine version, verifies all 128 expected stock ma
 
 Do not rebuild the art pipeline merely to restore the game: some generator sources are newer than the assets currently imported in the map. The committed Unreal content is the canonical playable snapshot. Art regeneration is a separate development activity.
 
+## Restore verification
+
+**Verified on 2026-12-28:** an independent GitHub clone passed Git object integrity and SHA-256 verification of all 1,613 restored project/source-art files. A separate clean clone of the identical source snapshot built with UE 5.9.0, loaded the map, and passed all 14 editor automation tests. [Verification record](Docs/VALIDATION.md).
+
 ## Status and limitations
 
 Development prototype, not a production release. The original development log records 14 passing editor automation tests and a full 151-step gameplay route with no failures; the packaged build was Development, not Shipping. Known remaining issues include localized z-fighting, some decal edges and dark third-person suit lighting. Performance was evaluated on an RTX 5080 at 1440p; other machines and hardware controllers were not verified.
